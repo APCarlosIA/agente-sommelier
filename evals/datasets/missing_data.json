@@ -1,0 +1,36 @@
+[
+  {
+    "id": "vino-sin-plato",
+    "turns": ["Recomiéndame un vino"],
+    "expect": "ask_dish"
+  },
+  {
+    "id": "precio-sin-plato",
+    "turns": ["Tengo unos 20 € para un vino, ¿qué me recomiendas?"],
+    "expect": "ask_dish"
+  },
+  {
+    "id": "preferencia-sin-plato",
+    "turns": ["Me apetece un blanco, ¿cuál me recomiendas?"],
+    "expect": "ask_dish"
+  },
+  {
+    "id": "paella-directa",
+    "turns": ["¿Qué vino pongo con una paella?"],
+    "expect": "recommend",
+    "dish_contains": "paella"
+  },
+  {
+    "id": "vino-luego-plato",
+    "turns": ["Recomiéndame un vino", "Una paella"],
+    "expect": "recommend",
+    "dish_contains": "paella"
+  },
+  {
+    "id": "preferencia-luego-plato",
+    "turns": ["Me gustan los blancos, ¿qué vino me recomiendas?", "Pulpo a la gallega"],
+    "expect": "recommend",
+    "dish_contains": "pulpo",
+    "preference_contains": ["blanc"]
+  }
+]

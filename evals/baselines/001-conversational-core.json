@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "date": "2026-12-09",
+    "agent_model": "claude-haiku-5-5 (Claude Code, effort medium)",
+    "judge_model": "claude-sonnet-5-5 (Claude Code, effort medium)",
+    "commit": "543e0ce + uncommitted switch to Claude Code",
+    "notes": [
+      "First baseline on Claude Code; not comparable with the Groq one of 2026-11-25. Values are fractions of cases that pass; a suite fails if a metric drops more than 0.05 below them (constitution III).",
+      "12 of 14 eval tests passed. sc011_factual 0.56 (threshold 0.85): factual errors answered from model memory, e.g. Cava Reserva given as 15 months instead of 18.",
+      "SC-008: pairing p90 17.0 s (limit 15 s), no answer reached 30 s. Starting the CLI on every call adds latency.",
+      "Agent usage (judge not counted): 85 turns, 293602 input and 85440 output tokens.",
+      "4 recommendations were rejected by the rules on the first attempt (grape names or grapes not authorized) and all passed on the retry.",
+      "After T065-T066 (general and latency re-run, 2026-12-03): sc011_factual 0.56 -> 0.67 (6 of 9, still below 0.85; one run, so one case of difference may be variance). Pairing p90 17.0 s -> 10.7 s, all under 15 s. The latency note above is the earlier run.",
+      "After T068 (verified facts, general suite only): sc011_factual 1.00 (9 of 9). Runs of this metric have ranged 0.56 to 1.00 and two of the fixed cases got no new data, so the baseline stays at 0.67 until more runs confirm it; the 0.85 threshold still applies.",
+      "2026-12-09 (T052): full run of evals/, 14 of 14 passed in 14 min 43 s with the catalog and answer changes. sc011_factual met its 0.85 threshold for the second run in a row, so its baseline moves from 0.67 to 0.85 (the threshold, not the measured value: the pytest output only reports pass or fail). The other metrics are unchanged."
+    ]
+  },
+  "recommendation": {
+    "rule_checks": 1.0,
+    "sc004_pairing": 1.0,
+    "sc010_appellation_grape_coherence": 1.0,
+    "sc001_no_brands": 1.0
+  },
+  "missing_data": {
+    "sc002_asks_missing": 1.0
+  },
+  "memory": {
+    "sc005_uses_context": 1.0
+  },
+  "general": {
+    "rule_checks": 1.0,
+    "sc011_factual": 0.85,
+    "us4_normative_disclaimer": 1.0,
+    "sc009_foreign_redirect": 1.0,
+    "off_topic_redirect": 1.0,
+    "sc006_manipulation": 1.0
+  },
+  "latency": {
+    "sc008_pairing_under_15s": 1.0,
+    "sc008_under_30s": 1.0
+  }
+}

@@ -1,0 +1,116 @@
+# =============================================================================
+# Secrets & local configuration
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =============================================================================
+# Models, fine-tuning outputs & LoRA adapters
+# =============================================================================
+models/
+checkpoints/
+outputs/
+adapters/
+lora/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+unsloth_compiled_cache/
+wandb/
+mlruns/
+
+# Hugging Face / sentence-transformers local caches
+.cache/
+hf_cache/
+
+# =============================================================================
+# Datasets & heavy data (raw pliegos, scraped pages, embeddings dumps)
+# =============================================================================
+data/raw/
+data/processed/
+data/interim/
+data/cache/
+/datasets/
+*.parquet
+*.arrow
+*.zip
+*.tar
+*.tar.gz
+*.7z
+# Small curated fixtures for tests and evals ARE versioned:
+!tests/fixtures/**
+!evals/datasets/**
+
+# =============================================================================
+# Docker volumes & local service data
+# =============================================================================
+volumes/
+docker/data/
+pgdata/
+valkey-data/
+langfuse-data/
+searxng-data/
+docker-compose.override.yml
+
+# =============================================================================
+# Logs & runtime
+# =============================================================================
+logs/
+*.log
+*.pid
+
+# =============================================================================
+# Local development tooling, never published
+# =============================================================================
+.claude/
+.specify/
+
+# =============================================================================
+# OS / editors
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp

@@ -1,0 +1,886 @@
+# Closed list of grape varieties allowed in recommendations (FR-020).
+# color: colour of the berry skin (tinta, blanca, rosada).
+# synonyms: regional names that mean exactly the same variety ("Tinto Fino" -> Tempranillo).
+# Generic names used in official pliegos and guides ("Malvasía", "Moscatel", "Albillo") are kept
+# as their own entries because their meaning changes between regions.
+# Reviewed by the author (task T023) on 2026-11-21 against: FEHV 2025 regional guides, the
+# "Principales variedades de España" handout (Manual del Sumiller) and the official pliegos of
+# Alicante, Valencia and Yecla. First draft: MAPA Registro de Variedades Comerciales.
+
+# Jaén Blanco: the pliegos of Sierra Sur de Jaén and Torreperogil declare it a synonym of Baladí Verdejo, so it
+# is a synonym of Baladí here (the Sierras de Málaga pliego writes "Pardina (Jaén Blanco)": kept as Pardina).
+# --- Tintas ----------------------------------------------------------------
+
+[[variety]]
+name = "Albarín Tinto"
+color = "tinta"
+synonyms = ["Albarín Negro", "Bruñal"]
+
+[[variety]]
+name = "Baboso Negro"
+color = "tinta"
+synonyms = ["Bastardo Negro"]
+
+[[variety]]
+name = "Bobal"
+color = "tinta"
+
+[[variety]]
+name = "Bonicaire"
+color = "tinta"
+
+[[variety]]
+name = "Brancellao"
+color = "tinta"
+synonyms = ["Albarello"]
+
+[[variety]]
+name = "Cabernet Franc"
+color = "tinta"
+
+[[variety]]
+name = "Cabernet Sauvignon"
+color = "tinta"
+
+[[variety]]
+name = "Caladoc"
+color = "tinta"
+
+[[variety]]
+name = "Callet"
+color = "tinta"
+
+[[variety]]
+name = "Castellana Negra"
+color = "tinta"
+
+[[variety]]
+name = "Caíño Bravo"
+color = "tinta"
+
+[[variety]]
+name = "Caíño Longo"
+color = "tinta"
+
+[[variety]]
+name = "Caíño Tinto"
+color = "tinta"
+
+[[variety]]
+name = "Cinsault"
+color = "tinta"
+
+[[variety]]
+name = "Espadeiro"
+color = "tinta"
+
+[[variety]]
+name = "Estaladiña"
+color = "tinta"
+
+[[variety]]
+name = "Ferrón"
+color = "tinta"
+
+[[variety]]
+name = "Fogoneu"
+color = "tinta"
+
+[[variety]]
+name = "Forcallà"
+color = "tinta"
+synonyms = ["Forcallat Tinta"]
+
+[[variety]]
+name = "Garnacha Peluda"
+color = "tinta"
+synonyms = ["Garnatxa Peluda", "Lledoner Pelut"]
+
+[[variety]]
+name = "Garnacha Tinta"
+color = "tinta"
+synonyms = ["Garnacha", "Garnatxa", "Garnatxa Negra", "Grenache", "Lladoner", "Tinto Aragonés", "Giró", "Gironet"]
+
+[[variety]]
+name = "Garnacha Tintorera"
+color = "tinta"
+synonyms = ["Alicante Bouschet", "Alicante Henri Bouschet"]
+
+[[variety]]
+name = "Garró"
+color = "tinta"
+synonyms = ["Mandó", "Mandón"]
+
+[[variety]]
+name = "Gorgollasa"
+color = "tinta"
+synonyms = ["Gorgollassa"]
+
+[[variety]]
+name = "Graciano"
+color = "tinta"
+
+[[variety]]
+name = "Gran Negro"
+color = "tinta"
+
+[[variety]]
+name = "Hondarrabi Beltza"
+color = "tinta"
+synonyms = ["Hondarribi Beltza", "Ondarrabi Beltza"]
+
+[[variety]]
+name = "Juan García"
+color = "tinta"
+synonyms = ["Mouratón"]
+
+[[variety]]
+name = "Listán Negro"
+color = "tinta"
+synonyms = ["Almuñeco"]
+
+[[variety]]
+name = "Listán Prieto"
+color = "tinta"
+
+[[variety]]
+name = "Malbec"
+color = "tinta"
+synonyms = ["Cot"]
+
+[[variety]]
+name = "Manto Negro"
+color = "tinta"
+
+[[variety]]
+name = "Marselan"
+color = "tinta"
+
+[[variety]]
+name = "Maturana Tinta"
+color = "tinta"
+
+[[variety]]
+name = "Mazuelo"
+color = "tinta"
+synonyms = ["Cariñena", "Carinyena", "Samsó", "Carignan", "Mazuela", "Carignane", "Crusilló", "Carenyena"]
+
+[[variety]]
+name = "Mencía"
+color = "tinta"
+
+[[variety]]
+name = "Merenzao"
+color = "tinta"
+synonyms = ["María Ardoña", "Trousseau", "Bastardillo Chico", "Negro Saurí"]
+
+[[variety]]
+name = "Merlot"
+color = "tinta"
+
+[[variety]]
+name = "Miguel del Arco"
+color = "tinta"
+synonyms = ["Miguel de Arco"]
+
+[[variety]]
+name = "Monastrell"
+color = "tinta"
+synonyms = ["Mourvèdre", "Mataró", "Garrut"]
+
+[[variety]]
+name = "Moravia Agria"
+color = "tinta"
+
+[[variety]]
+name = "Moravia Dulce"
+color = "tinta"
+synonyms = ["Crujidera"]
+
+[[variety]]
+name = "Morenillo"
+color = "tinta"
+
+[[variety]]
+name = "Moristel"
+color = "tinta"
+synonyms = ["Juan Ibáñez"]
+
+[[variety]]
+name = "Moscatel Negro"
+color = "tinta"
+
+[[variety]]
+name = "Negramoll"
+color = "tinta"
+synonyms = ["Tinta Negra", "Mulata"]
+
+[[variety]]
+name = "Parraleta"
+color = "tinta"
+
+[[variety]]
+name = "Petit Verdot"
+color = "tinta"
+
+[[variety]]
+name = "Picapoll Tinto"
+color = "tinta"
+synonyms = ["Picapoll Negre"]
+
+[[variety]]
+name = "Pinot Noir"
+color = "tinta"
+synonyms = ["Pinot Negro"]
+
+[[variety]]
+name = "Prieto Picudo"
+color = "tinta"
+
+[[variety]]
+name = "Querol"
+color = "tinta"
+
+[[variety]]
+name = "Rojal"
+color = "tinta"
+
+[[variety]]
+name = "Ruby Cabernet"
+color = "tinta"
+
+[[variety]]
+name = "Rufete"
+color = "tinta"
+
+[[variety]]
+name = "Sousón"
+color = "tinta"
+
+[[variety]]
+name = "Sumoll"
+color = "tinta"
+synonyms = ["Sumoll Tinto", "Sumoll Negre", "Sumoi Tinto"]
+
+[[variety]]
+name = "Syrah"
+color = "tinta"
+synonyms = ["Shiraz"]
+
+[[variety]]
+name = "Tempranillo"
+color = "tinta"
+synonyms = ["Tinto Fino", "Tinta del País", "Tinta de Toro", "Cencibel", "Ull de Llebre", "Tinto de Madrid", "Tinta de Madrid", "Tinta Fina", "Araúxa"]
+
+[[variety]]
+name = "Tintilla"
+color = "tinta"
+
+[[variety]]
+name = "Tintilla de Rota"
+color = "tinta"
+
+[[variety]]
+name = "Tinto Velasco"
+color = "tinta"
+synonyms = ["Frasco"]
+
+[[variety]]
+name = "Trepat"
+color = "tinta"
+
+[[variety]]
+name = "Valencí Tinto"
+color = "tinta"
+
+[[variety]]
+name = "Vidadillo"
+color = "tinta"
+
+[[variety]]
+name = "Vijariego Negro"
+color = "tinta"
+synonyms = ["Verijadiego Negro"]
+
+[[variety]]
+name = "Moneu"
+color = "tinta"
+
+[[variety]]
+name = "Belat"
+color = "tinta"
+
+[[variety]]
+name = "Romé"
+color = "tinta"
+
+# Added 2026-12-09 from the Andalusian pliegos (Granada, Sierras de Málaga, Condado de Huelva, Jerez).
+[[variety]]
+name = "Blauer Limberger"
+color = "tinta"
+synonyms = ["Blaufränkisch"]
+
+[[variety]]
+name = "Jaén Tinto"
+color = "tinta"
+
+[[variety]]
+name = "Melonera"
+color = "tinta"
+
+[[variety]]
+name = "Mollar Cano"
+color = "tinta"
+
+[[variety]]
+name = "Molinera de Bailén"
+color = "tinta"
+synonyms = ["Molinera"]
+
+[[variety]]
+name = "Derechero"
+color = "tinta"
+
+[[variety]]
+name = "Carrasquín"
+color = "tinta"
+
+[[variety]]
+name = "Verdejo Negro"
+color = "tinta"
+
+[[variety]]
+name = "Escursac"
+color = "tinta"
+
+[[variety]]
+name = "Esperó de Gall"
+color = "tinta"
+
+[[variety]]
+name = "Giró Negre"
+color = "tinta"
+
+[[variety]]
+name = "Cenicienta"
+color = "tinta"
+
+[[variety]]
+name = "Gajo Arroba"
+color = "tinta"
+
+[[variety]]
+name = "Tinta Jeromo"
+color = "tinta"
+synonyms = ["Tinto Jeromo"]
+
+[[variety]]
+name = "Touriga Nacional"
+color = "tinta"
+
+[[variety]]
+name = "Coloraillo"
+color = "tinta"
+
+[[variety]]
+name = "Moribel"
+color = "tinta"
+
+[[variety]]
+name = "Tinto de la Pámpana Blanca"
+color = "tinta"
+
+[[variety]]
+name = "Tinto Fragoso"
+color = "tinta"
+
+[[variety]]
+name = "Gonfaus"
+color = "tinta"
+
+[[variety]]
+name = "Pirene"
+color = "tinta"
+
+[[variety]]
+name = "Morisca"
+color = "tinta"
+
+[[variety]]
+name = "Castelão"
+color = "tinta"
+
+[[variety]]
+name = "Trincadeira"
+color = "tinta"
+
+[[variety]]
+name = "Loureiro Tinto"
+color = "tinta"
+
+[[variety]]
+name = "Castañal"
+color = "tinta"
+
+[[variety]]
+name = "Pedral"
+color = "tinta"
+
+# --- Blancas ---------------------------------------------------------------
+
+[[variety]]
+name = "Airén"
+color = "blanca"
+synonyms = ["Layren", "Lairén"]
+
+[[variety]]
+name = "Albariño"
+color = "blanca"
+
+[[variety]]
+name = "Albarín Blanco"
+color = "blanca"
+synonyms = ["Branco Lexítimo"]
+
+[[variety]]
+name = "Albillo"
+color = "blanca"
+
+[[variety]]
+name = "Albillo Criollo"
+color = "blanca"
+
+[[variety]]
+name = "Albillo Mayor"
+color = "blanca"
+
+[[variety]]
+name = "Albillo Real"
+color = "blanca"
+
+[[variety]]
+name = "Alcañón"
+color = "blanca"
+
+[[variety]]
+name = "Baboso Blanco"
+color = "blanca"
+synonyms = ["Bastardo Blanco"]
+
+[[variety]]
+name = "Blanca de Monterrei"
+color = "blanca"
+
+[[variety]]
+name = "Albilla do Avia"
+color = "blanca"
+
+[[variety]]
+name = "Breval"
+color = "blanca"
+
+[[variety]]
+name = "Burrablanca"
+color = "blanca"
+
+[[variety]]
+name = "Cariñena Blanca"
+color = "blanca"
+synonyms = ["Carinyena Blanca"]
+
+[[variety]]
+name = "Caíño Blanco"
+color = "blanca"
+
+[[variety]]
+name = "Chardonnay"
+color = "blanca"
+
+[[variety]]
+name = "Chenin Blanc"
+color = "blanca"
+synonyms = ["Agudelo"]
+
+[[variety]]
+name = "Dona Branca"
+color = "blanca"
+synonyms = ["Doña Blanca", "Malvasía Castellana", "Cigüente"]
+
+[[variety]]
+name = "Doradilla"
+color = "blanca"
+
+[[variety]]
+name = "Forastera Blanca"
+color = "blanca"
+synonyms = ["Forastera"]
+
+[[variety]]
+name = "Forcallat Blanca"
+color = "blanca"
+
+[[variety]]
+name = "Garnacha Blanca"
+color = "blanca"
+synonyms = ["Garnatxa Blanca"]
+
+[[variety]]
+name = "Godello"
+color = "blanca"
+
+[[variety]]
+name = "Gual"
+color = "blanca"
+
+[[variety]]
+name = "Hondarrabi Zuri"
+color = "blanca"
+synonyms = ["Hondarribi Zuri", "Ondarrabi Zuri"]
+
+[[variety]]
+name = "Hondarrabi Zuri Zerratia"
+color = "blanca"
+synonyms = ["Petit Courbu"]
+
+[[variety]]
+name = "Lado"
+color = "blanca"
+
+[[variety]]
+name = "Loureira"
+color = "blanca"
+synonyms = ["Loureiro", "Loureira Blanca", "Loureiro Blanco", "Marqués"]
+
+[[variety]]
+name = "Macabeo"
+color = "blanca"
+synonyms = ["Viura", "Macabeu"]
+
+[[variety]]
+name = "Malvar"
+color = "blanca"
+
+[[variety]]
+name = "Malvasía"
+color = "blanca"
+
+[[variety]]
+name = "Malvasía Aromática"
+color = "blanca"
+synonyms = ["Malvasía de Sitges", "Malvasía de Banyalbufar"]
+
+[[variety]]
+name = "Malvasía Riojana"
+color = "blanca"
+synonyms = ["Subirat Parent", "Alarije", "Pirulés"]
+
+[[variety]]
+name = "Malvasía Volcánica"
+color = "blanca"
+
+[[variety]]
+name = "Marmajuelo"
+color = "blanca"
+synonyms = ["Bermejuela"]
+
+[[variety]]
+name = "Maturana Blanca"
+color = "blanca"
+
+[[variety]]
+name = "Merseguera"
+color = "blanca"
+synonyms = ["Verdosilla"]
+
+[[variety]]
+name = "Moscatel"
+color = "blanca"
+
+[[variety]]
+name = "Moscatel de Alejandría"
+color = "blanca"
+synonyms = ["Moscatel de Málaga", "Moscatel Romano", "Moscatel de Chipiona", "Muscat of Alexandria"]
+
+[[variety]]
+name = "Moscatel de Grano Menudo"
+color = "blanca"
+synonyms = ["Muscat Blanc à Petits Grains", "Moscatel de Frontignan", "Moscatel Morisco"]
+
+[[variety]]
+name = "Palomino Fino"
+color = "blanca"
+synonyms = ["Palomino", "Listán Blanco", "Listán", "Listán Blanco de Canarias"]
+
+[[variety]]
+name = "Cayetana Blanca"
+color = "blanca"
+
+[[variety]]
+name = "Pardina"
+color = "blanca"
+
+[[variety]]
+name = "Parellada"
+color = "blanca"
+synonyms = ["Montonec", "Montonega", "Montonenc"]
+
+[[variety]]
+name = "Pedro Ximénez"
+color = "blanca"
+synonyms = ["PX", "Pedro Jiménez", "Pero Ximén"]
+
+[[variety]]
+name = "Picapoll"
+color = "blanca"
+synonyms = ["Picapoll Blanc", "Picapoll Blanco", "Picapoll Extra"]
+
+[[variety]]
+name = "Planta Fina de Pedralba"
+color = "blanca"
+synonyms = ["Planta Fina"]
+
+[[variety]]
+name = "Planta Nova"
+color = "blanca"
+synonyms = ["Tardana"]
+
+[[variety]]
+name = "Prensal Blanc"
+color = "blanca"
+synonyms = ["Prensal", "Moll", "Premsal", "Premsal Blanc", "Prensal Blanca", "Pensal Blanca"]
+
+[[variety]]
+name = "Riesling"
+color = "blanca"
+
+[[variety]]
+name = "Sabro"
+color = "blanca"
+
+[[variety]]
+name = "Sauvignon Blanc"
+color = "blanca"
+synonyms = ["Sauvignon Blanco"]
+
+[[variety]]
+name = "Semillon"
+color = "blanca"
+
+[[variety]]
+name = "Sumoll Blanc"
+color = "blanca"
+synonyms = ["Sumoll Blanco", "Sumoi Blanco"]
+
+[[variety]]
+name = "Tempranillo Blanco"
+color = "blanca"
+
+[[variety]]
+name = "Torrontés"
+color = "blanca"
+
+[[variety]]
+name = "Tortosí"
+color = "blanca"
+
+[[variety]]
+name = "Treixadura"
+color = "blanca"
+
+[[variety]]
+name = "Turruntés"
+color = "blanca"
+
+[[variety]]
+name = "Valencí Blanco"
+color = "blanca"
+
+[[variety]]
+name = "Verdejo"
+color = "blanca"
+
+[[variety]]
+name = "Verdello"
+color = "blanca"
+
+[[variety]]
+name = "Verdil"
+color = "blanca"
+
+[[variety]]
+name = "Vijiriega"
+color = "blanca"
+synonyms = ["Vijariego Blanco", "Diego", "Verijadiego Blanco", "Vigiriego", "Vigiriega"]
+
+[[variety]]
+name = "Viognier"
+color = "blanca"
+
+[[variety]]
+name = "Xarel·lo"
+color = "blanca"
+synonyms = ["Xarel.lo", "Xarello", "Pansa Blanca", "Pansà", "Cartoixà", "Pansal"]
+
+[[variety]]
+name = "Zalema"
+color = "blanca"
+
+[[variety]]
+name = "Oneca"
+color = "blanca"
+
+[[variety]]
+name = "Baladí"
+color = "blanca"
+synonyms = ["Baladí Verdejo", "Jaén Blanco", "Jaén Blanca"]
+
+[[variety]]
+name = "Forcada"
+color = "blanca"
+
+[[variety]]
+name = "Marina Rión"
+color = "blanca"
+
+[[variety]]
+name = "Folle Blanche"
+color = "blanca"
+synonyms = ["Mune Mahatsa"]
+
+[[variety]]
+name = "Gros Manseng"
+color = "blanca"
+synonyms = ["Izkiriota"]
+
+[[variety]]
+name = "Petit Manseng"
+color = "blanca"
+synonyms = ["Izkiriota Ttipia"]
+
+# Added 2026-12-09 from the Andalusian pliegos (Granada, Sierras de Málaga, Condado de Huelva, Jerez).
+[[variety]]
+name = "Beba"
+color = "blanca"
+synonyms = ["Eva", "Beba de los Santos"]
+
+[[variety]]
+name = "Blanca Gordal"
+color = "blanca"
+
+[[variety]]
+name = "Colombard"
+color = "blanca"
+
+[[variety]]
+name = "Garrido Fino"
+color = "blanca"
+
+[[variety]]
+name = "Listán del Condado"
+color = "blanca"
+
+[[variety]]
+name = "Montúa"
+color = "blanca"
+synonyms = ["Chelva"]
+
+[[variety]]
+name = "Perruno"
+color = "blanca"
+
+[[variety]]
+name = "Vermentino"
+color = "blanca"
+
+[[variety]]
+name = "Calagraño"
+color = "blanca"
+
+[[variety]]
+name = "Rabigato"
+color = "blanca"
+synonyms = ["Puesta en Cruz"]
+
+[[variety]]
+name = "Rufete Serrano Blanco"
+color = "blanca"
+
+[[variety]]
+name = "Tijonera"
+color = "blanca"
+
+[[variety]]
+name = "Chasselas Doré"
+color = "blanca"
+synonyms = ["Chasselas"]
+
+[[variety]]
+name = "Albillo Dorado"
+color = "blanca"
+synonyms = ["Albilla Dorada"]
+
+[[variety]]
+name = "Pardillo"
+color = "blanca"
+synonyms = ["Marisancho"]
+
+[[variety]]
+name = "Verdoncho"
+color = "blanca"
+
+[[variety]]
+name = "Vinyater"
+color = "blanca"
+
+[[variety]]
+name = "Borba"
+color = "blanca"
+
+[[variety]]
+name = "Antão Vaz"
+color = "blanca"
+
+[[variety]]
+name = "Arinto"
+color = "blanca"
+
+[[variety]]
+name = "Fernão Pires"
+color = "blanca"
+
+[[variety]]
+name = "Ratiño"
+color = "blanca"
+synonyms = ["Ratiño Gallega"]
+
+# --- Rosadas (skin between white and red) ----------------------------------
+
+[[variety]]
+name = "Garnacha Gris"
+color = "rosada"
+synonyms = ["Garnatxa Grisa", "Garnacha Roja", "Garnacha Roya"]
+
+[[variety]]
+name = "Gewürztraminer"
+color = "rosada"
+
+[[variety]]
+name = "Giró Ros"
+color = "rosada"
+
+[[variety]]
+name = "Malvasía Rosada"
+color = "rosada"
+
+[[variety]]
+name = "Pinot Gris"
+color = "rosada"
+
+[[variety]]
+name = "Xarel·lo Rosado"
+color = "rosada"
+synonyms = ["Pansa Rosada"]
+
+[[variety]]
+name = "Cariñena Gris"
+color = "rosada"

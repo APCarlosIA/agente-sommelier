@@ -1,0 +1,43 @@
+# Verified facts the agent may state, each copied from an official source (FR-022).
+# Never add a fact from memory: read the source first and record the version consulted.
+# Provisional until the RAG over the pliegos replaces this hand-made list.
+
+[[fact]]
+topic = "Cava"
+keywords = ["cava", "cavas"]
+statements = [
+    "El Cava se elabora por el método tradicional, con segunda fermentación en botella, y permanece al menos 9 meses en contacto con las lías en esa misma botella.",
+    "Reserva: no menos de 18 meses desde el tiraje hasta el degüelle.",
+    "Gran Reserva: no menos de 30 meses desde el tiraje hasta el degüelle, en la misma bodega.",
+    "Paraje Calificado: no menos de 36 meses desde el tiraje hasta el degüelle.",
+]
+source = "Pliego de condiciones de la DOP Cava (MAPA)"
+url = "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf"
+version = "Resolución de 9 de enero de 2026 (BOE de 20 de enero de 2026)"
+
+[[fact]]
+topic = "Vino de Pago"
+keywords = ["vino de pago", "vinos de pago", "vino de pagos"]
+statements = [
+    "Es un término tradicional para un vino cuya denominación de origen protegida es un pago: un paraje o sitio rural con suelo y microclima propios, con un nombre vinculado tradicionalmente al cultivo de la vid y menor que cualquiera de los municipios en los que se ubica.",
+    "Los vinos los elaboran y embotellan los titulares de los viñedos del pago; con autorización excepcional, en bodegas próximas.",
+    "Toda la uva procede de viñedos del pago, y el vino se elabora, almacena y cría separado de otros vinos.",
+    "Exige un sistema de calidad integral con, como mínimo, los requisitos de las Denominaciones de Origen Calificadas.",
+]
+source = "Ley 6/2015, disposición adicional tercera (BOE), para ámbitos de más de una comunidad autónoma"
+url = "https://www.boe.es/buscar/act.php?id=BOE-A-2015-5288"
+version = "Texto consolidado, última modificación de 24 de diciembre de 2022"
+
+[[fact]]
+topic = "Vino Naranja del Condado de Huelva"
+keywords = ["vino naranja", "vinos naranja", "naranja del condado"]
+statements = [
+    "Es un vino aromatizado con indicación geográfica protegida, no un vino de denominación de origen: se parte de vino blanco de la DOP Condado de Huelva (hasta 14,5 % vol.) o de mosto de uva blanca fresca apagado con alcohol de la zona.",
+    "Se aromatiza con un preparado de cortezas de naranja natural maceradas al menos seis meses en alcohol vínico, y se envejece un mínimo de 2 años en botas o bocoyes de roble de menos de 650 litros.",
+    "Características analíticas: entre 14,5 % y 17 % vol. de alcohol adquirido y al menos 130 g/l de azúcares reductores.",
+    "Características organolépticas: color entre teja y caoba, nariz con aromas cítricos y matices de envejecimiento, y boca dulce con aroma retronasal a cítricos.",
+    "Se elabora y envejece solo en los municipios de Almonte, Bollullos Par del Condado, Chucena, Gibraleón, La Palma del Condado, Manzanilla, Moguer, Rociana del Condado, San Juan del Puerto y Villalba del Alcor.",
+]
+source = "Expediente técnico de la IGP Vino Naranja del Condado de Huelva (MAPA)"
+url = "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/prod.-vitiv.-aromatizados/vino_naranja_2014_03_20.pdf"
+version = "Archivo del MAPA de 2014-03-20 (reconocimiento: Orden de 6 de julio de 2011, BOE de 12 de septiembre de 2011); consultado el 2026-12-09"

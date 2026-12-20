@@ -1,0 +1,1185 @@
+# Closed list of Spanish wine quality designations (FR-010).
+# kind: DOCa, DO, VC (Vino de Calidad con IG), VP (Vino de Pago) -> all DOP categories; IGP = Vino de la Tierra.
+# Reviewed by the author (task T023) on 2026-11-21 against: FEHV 2025 regional guides,
+# the author's wine map (68 DO, 2 DOCa, 6 VC, 42 IGP, 21 VP) and the official pliegos of
+# Alicante, Utiel-Requena, Valencia and Yecla. First draft: MAPA, eAmbrosia and Wikipedia.
+# varieties: authorized grapes (canonical names in grape_varieties.toml), FR-021. A grape is listed only
+# if the pliego or the official DO/IGP website names it; each entry cites its source above its list.
+# Reviewed by the author (task T057) on 2026-12-09, which also added the Vinos de Pago that were
+# missing: 149 figures today (2 DOCa, 71 DO, 6 VC, 27 VP, 43 IGP).
+
+# --- DOCa / DOQ ------------------------------------------------------------
+
+[[appellation]]
+name = "Priorat"
+kind = "DOCa"
+synonyms = ["Priorato"]
+# Priorat: pliego de condiciones (MAPA file priorat_2022_09_06), section 6: recommended and authorized; Carinena, Mazuela o Samso = Mazuelo, Pansal = Xarel.lo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/priorat_2022_09_06.pdf
+varieties = ["Garnacha Tinta", "Mazuelo", "Garnacha Peluda", "Cabernet Sauvignon", "Cabernet Franc", "Tempranillo", "Pinot Noir", "Merlot", "Syrah", "Picapoll Tinto", "Garnacha Blanca", "Macabeo", "Pedro Ximénez", "Chenin Blanc", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Xarel·lo", "Picapoll", "Viognier"]
+
+[[appellation]]
+name = "Rioja"
+kind = "DOCa"
+# Rioja: pliego de condiciones (Consejo Regulador), section 6: 5 red and 9 white, plus Calagraño only
+# from vines planted before 27 October 1970. Its Malvasía is Malvasía Riojana. Consulted 2026-12-09.
+#   https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf
+grape_names = { "Malvasía" = "Malvasía Riojana" }
+varieties = ["Tempranillo", "Garnacha Tinta", "Graciano", "Mazuelo", "Maturana Tinta", "Macabeo", "Malvasía Riojana", "Garnacha Blanca", "Tempranillo Blanco", "Maturana Blanca", "Turruntés", "Chardonnay", "Sauvignon Blanc", "Verdejo", "Calagraño"]
+
+# --- DO --------------------------------------------------------------------
+
+[[appellation]]
+name = "Abona"
+kind = "DO"
+# Abona: pliego de condiciones (MAPA file abona_2011_01_01), section 6: 15 white (preferred + authorized) and 15 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/abona_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Listán Prieto", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "Alella"
+kind = "DO"
+# Alella: pliego de condiciones (MAPA file alella_2020_03_04), section 6: recommended and authorized; Pansa blanca = Xarello; its Malvasia and Moscatel are the generic ones. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/alella_2020_03_04.pdf
+varieties = ["Garnacha Blanca", "Moscatel", "Xarel·lo", "Chardonnay", "Chenin Blanc", "Macabeo", "Malvasía", "Moscatel de Grano Menudo", "Parellada", "Picapoll", "Sauvignon Blanc", "Garnacha Tinta", "Cabernet Sauvignon", "Garnacha Peluda", "Merlot", "Monastrell", "Pinot Noir", "Mazuelo", "Sumoll", "Syrah", "Tempranillo"]
+
+[[appellation]]
+name = "Alicante"
+kind = "DO"
+# Alicante: pliego de condiciones, section 6,
+# https://portalagrari.gva.es/documents/366567370/376757722/Pliego+DOP+ALICANTE+2024.pdf/9e3e6c04-b601-3a2d-0f7a-6c4b2731b0bc
+# (web: https://vinosalicantedop.org/),
+# consulted 2026-12-09: principales, historicas y secundarias. Kept on purpose (author decision):
+# the generic "Malvasia" (the pliego's "Subirat Parent (malvasia)" is our Malvasia Riojana) and "Moscatel".
+# Checked again against the MAPA copy (2024-07-25), same list:
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/alicante_2024_07_25.pdf
+varieties = ["Moscatel de Alejandría", "Malvasía Riojana", "Merseguera", "Verdil", "Monastrell", "Garnacha Tintorera", "Garnacha Tinta", "Bobal", "Tortosí", "Pedro Ximénez", "Forcallat Blanca", "Planta Nova", "Valencí Blanco", "Forcallà", "Bonicaire", "Miguel del Arco", "Garró", "Trepat", "Valencí Tinto", "Airén", "Chardonnay", "Moscatel de Grano Menudo", "Macabeo", "Planta Fina de Pedralba", "Sauvignon Blanc", "Viognier", "Verdejo", "Garnacha Blanca", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Pinot Noir", "Petit Verdot", "Syrah", "Tempranillo", "Moscatel", "Malvasía"]
+
+[[appellation]]
+name = "Almansa"
+kind = "DO"
+# Almansa: pliego de condiciones (MAPA file almansa_2026_04_27), section 6: 10 red and 6 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/almansa_2026_04_27.pdf
+varieties = ["Garnacha Tintorera", "Monastrell", "Cabernet Sauvignon", "Tempranillo", "Syrah", "Merlot", "Garnacha Tinta", "Petit Verdot", "Pinot Noir", "Cabernet Franc", "Chardonnay", "Sauvignon Blanc", "Verdejo", "Macabeo", "Garnacha Blanca", "Moscatel de Grano Menudo"]
+
+[[appellation]]
+name = "Arabako Txakolina"
+kind = "DO"
+synonyms = ["Chacolí de Álava", "Txakoli de Álava"]
+# Arabako Txakolina: pliego de condiciones (MAPA file chacoli_alava_2025_09_11),
+# section 6: 10 varieties, 3 of them recommended. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chacoli_alava_2025_09_11.pdf
+varieties = ["Hondarrabi Zuri", "Hondarrabi Beltza", "Hondarrabi Zuri Zerratia", "Gros Manseng", "Petit Manseng", "Sauvignon Blanc", "Riesling", "Chardonnay", "Pinot Noir", "Cabernet Franc"]
+
+[[appellation]]
+name = "Arlanza"
+kind = "DO"
+# Arlanza: pliego de condiciones (MAPA file arlanza_2024_10_29), section 6: 2 white and 6 red (Tinta del Pais main; = Tempranillo; Viura = Macabeo). Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arlanza_2024_10_29.pdf
+varieties = ["Albillo Mayor", "Macabeo", "Tempranillo", "Garnacha Tinta", "Mencía", "Cabernet Sauvignon", "Merlot", "Petit Verdot"]
+
+[[appellation]]
+name = "Arribes"
+kind = "DO"
+# Arribes: pliego de condiciones (MAPA file arribes_2025_11_07), section 6: 6 white and 11 red; Bruñal (sin. Albarín Tinto), Mandón = Garró, Bastardillo Chico = Merenzao, Puesta en Cruz = Rabigato. Old plots with Palomino and Garnacha Gris interleaved are an exception and not listed. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arribes_2025_11_07.pdf
+# Also allowed, only on plots planted before 1 January 1980 with interleaved vines: Palomino and Garnacha Gris.
+# Included at the author's request.
+varieties = ["Dona Branca", "Verdejo", "Albillo Real", "Albillo Mayor", "Rabigato", "Tijonera", "Juan García", "Rufete", "Tempranillo", "Garnacha Tinta", "Mencía", "Albarín Tinto", "Syrah", "Merenzao", "Tinta Jeromo", "Garró", "Gajo Arroba", "Palomino Fino", "Garnacha Gris"]
+
+[[appellation]]
+name = "Bierzo"
+kind = "DO"
+# Bierzo: pliego de condiciones (MAPA file bierzo_2021_07_23), section 6: 4 red and 4 white; Doña Blanca = Dona Branca, Malvasia Riojana (o Alarije, Rojal); the generic Malvasia is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bierzo_2021_07_23.pdf
+grape_names = { "Rojal" = "Malvasía Riojana" }
+varieties = ["Mencía", "Garnacha Tintorera", "Merenzao", "Estaladiña", "Dona Branca", "Godello", "Malvasía Riojana", "Palomino Fino"]
+
+[[appellation]]
+name = "Binissalem"
+kind = "DO"
+# Binissalem: pliego de condiciones (MAPA file binissalem_2026_04_27), section 6: 12 red and 7 white; main: Manto Negro, Moll or Prensal Blanca and the Moscatels; the generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/binissalem_2026_04_27.pdf
+varieties = ["Manto Negro", "Callet", "Tempranillo", "Monastrell", "Cabernet Sauvignon", "Merlot", "Syrah", "Gorgollasa", "Escursac", "Giró Negre", "Esperó de Gall", "Fogoneu", "Prensal Blanc", "Parellada", "Macabeo", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Chardonnay", "Giró Ros"]
+
+[[appellation]]
+name = "Bizkaiko Txakolina"
+kind = "DO"
+synonyms = ["Chacolí de Bizkaia", "Txakoli de Bizkaia", "Chacolí de Vizcaya"]
+# Bizkaiko Txakolina: pliego de condiciones (MAPA file chacoli_bizkaia_2025_12_08),
+# section 6: 11 varieties; Mune Mahatsa = Folle Blanche. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chacoli_bizkaia_2025_12_08.pdf
+varieties = ["Hondarrabi Zuri", "Hondarrabi Beltza", "Hondarrabi Zuri Zerratia", "Folle Blanche", "Gros Manseng", "Petit Manseng", "Sauvignon Blanc", "Riesling", "Chardonnay", "Pinot Noir", "Cabernet Franc"]
+
+[[appellation]]
+name = "Bullas"
+kind = "DO"
+# Bullas: pliego de condiciones, revision 3 (July 2019), section 6: 8 red and 7 white; main ones
+# Monastrell and Macabeo. The generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bullas_ccaa_2019_07_01.pdf
+varieties = ["Monastrell", "Tempranillo", "Cabernet Sauvignon", "Syrah", "Merlot", "Garnacha Tinta", "Garnacha Tintorera", "Petit Verdot", "Macabeo", "Airén", "Chardonnay", "Malvasía", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Sauvignon Blanc"]
+
+[[appellation]]
+name = "Calatayud"
+kind = "DO"
+# Calatayud: pliego de condiciones (MAPA file calatayud_2024_02_26), section 6: 8 red and 7 white (Orden AGA/43/2024, BOA 22/01/2024); Mazuela = Mazuelo, its Malvasia is the generic one, the generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/calatayud_2024_02_26.pdf
+varieties = ["Garnacha Tinta", "Tempranillo", "Bobal", "Mazuelo", "Monastrell", "Cabernet Sauvignon", "Syrah", "Merlot", "Garnacha Blanca", "Macabeo", "Malvasía", "Moscatel de Alejandría", "Sauvignon Blanc", "Chardonnay", "Gewürztraminer"]
+
+[[appellation]]
+name = "Campo de Borja"
+kind = "DO"
+# Campo de Borja: pliego de condiciones (MAPA file campo_de_borja_2024_12_13), section 6: 9 red and 8 white (PDO-ES-0180-AM04); Mazuela = Mazuelo, the generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/campo_de_borja_2024_12_13.pdf
+varieties = ["Garnacha Tinta", "Garnacha Tintorera", "Tempranillo", "Mazuelo", "Cabernet Sauvignon", "Merlot", "Syrah", "Caladoc", "Marselan", "Garnacha Blanca", "Macabeo", "Chardonnay", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Sauvignon Blanc", "Verdejo", "Viognier"]
+
+[[appellation]]
+name = "Campo de Calatrava"
+kind = "DO"
+# Campo de Calatrava: pliego de condiciones (MAPA file campo_de_calatrava_2025_10_20), section 6: 10 red and 11 white; Cencibel = Tempranillo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/campo_de_calatrava_2025_10_20.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Bobal", "Petit Verdot", "Cabernet Franc", "Graciano", "Garnacha Tintorera", "Malbec", "Airén", "Macabeo", "Verdejo", "Chardonnay", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Riesling", "Moscatel de Alejandría", "Gewürztraminer", "Viognier", "Albariño"]
+
+[[appellation]]
+name = "Cariñena"
+kind = "DO"
+# Carinena: pliego de condiciones (MAPA file carinena_2025_10_07), section 6: 9 red (6 main, 3 secondary) and 8 white (3 main, 5 secondary), Orden AGA/1228/2025 (BOA 25/09/2025); its red Carinena (Mazuela) is our Mazuelo; Carinena Blanca is a separate white; the generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/carinena_2025_10_07.pdf
+varieties = ["Garnacha Tinta", "Cabernet Sauvignon", "Mazuelo", "Merlot", "Syrah", "Tempranillo", "Moristel", "Monastrell", "Vidadillo", "Garnacha Blanca", "Macabeo", "Chardonnay", "Cariñena Blanca", "Moscatel de Alejandría", "Parellada", "Sauvignon Blanc", "Verdejo"]
+
+[[appellation]]
+name = "Catalunya"
+kind = "DO"
+synonyms = ["Cataluña"]
+# Catalunya: pliego de condiciones (MAPA file cataluna_2024_03_25), section 6: 20 white and 18 red (R/A marks ignored); Malvasia de Sitges = Malvasia Aromatica, Subirat Parent = Malvasia Riojana, Garnacha roja o gris = Garnacha Gris, Mando/Garro = Garro. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cataluna_2024_03_25.pdf
+varieties = ["Albariño", "Chardonnay", "Chenin Blanc", "Garnacha Blanca", "Gewürztraminer", "Macabeo", "Malvasía Aromática", "Malvasía Riojana", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Pedro Ximénez", "Picapoll", "Riesling", "Sauvignon Blanc", "Sumoll Blanc", "Vinyater", "Viognier", "Xarel·lo", "Xarel·lo Rosado", "Cabernet Franc", "Cabernet Sauvignon", "Garnacha Tinta", "Garnacha Peluda", "Garnacha Gris", "Garnacha Tintorera", "Garró", "Marselan", "Merlot", "Monastrell", "Petit Verdot", "Picapoll Tinto", "Pinot Noir", "Mazuelo", "Sumoll", "Syrah", "Trepat", "Tempranillo"]
+
+[[appellation]]
+name = "Cava"
+kind = "DO"
+# Cava: pliego de condiciones file "pliego_de_condiciones_dop_cava.pdf" (given by the author), last
+# modification: Resolucion de 9 de enero de 2026 de la DGA, BOE de 20 de enero de 2026. Section 6:
+# 5 white (Macabeo (Viura), Xarel.lo, Parellada, Malvasia (Subirat Parent), Chardonnay) and 4 red
+# (Garnacha tinta, Monastrell, Pinot Noir, Trepat). Consulted 2026-12-09. Its "Malvasia (Subirat
+# Parent)" is our Malvasia Riojana, so the generic Malvasia is not listed.
+# Related official documents (MAPA):
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/htm/documento-unico-dop-cava.pdf
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/htm/parajescalificadoscava.pdf
+varieties = ["Macabeo", "Xarel·lo", "Parellada", "Malvasía Riojana", "Chardonnay", "Garnacha Tinta", "Monastrell", "Pinot Noir", "Trepat"]
+
+[[appellation]]
+name = "Cigales"
+kind = "DO"
+# Cigales: pliego de condiciones (MAPA file cigales_2022_03_25), section 6: 5 white and 7 red; Tinto del Pais = Tempranillo; matches the list below. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf
+varieties = ["Verdejo", "Albillo Mayor", "Macabeo", "Sauvignon Blanc", "Garnacha Blanca", "Tempranillo", "Garnacha Tinta", "Garnacha Gris", "Garnacha Tintorera", "Syrah", "Merlot", "Cabernet Sauvignon"]
+
+[[appellation]]
+name = "Conca de Barberà"
+kind = "DO"
+# Conca de Barbera: pliego de condiciones (MAPA file conca_de_barbera_2024_10_24), section 6: 10 white and 13 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/conca_de_barbera_2024_10_24.pdf
+varieties = ["Chardonnay", "Chenin Blanc", "Garnacha Blanca", "Macabeo", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Sauvignon Blanc", "Sumoll Blanc", "Viognier", "Cabernet Franc", "Cabernet Sauvignon", "Garró", "Garnacha Tinta", "Merlot", "Monastrell", "Pinot Noir", "Querol", "Mazuelo", "Sumoll", "Syrah", "Trepat", "Tempranillo"]
+
+[[appellation]]
+name = "Condado de Huelva"
+kind = "DO"
+# Condado de Huelva: pliego consolidated by Orden de 27 de febrero de 2026 (BOJA 44, 05/03/2026),
+# section F: 14 white (Zalema the main one) and 10 red. Consulted 2026-12-09. Mapped: Tintilla de
+# Rota = Graciano. "Listan del Condado" and "Garrido Fino" are kept as their own varieties because
+# the pliego lists them apart from Palomino Fino.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/condado_de_huelva_2026_07_31.pdf
+varieties = ["Zalema", "Palomino Fino", "Listán del Condado", "Garrido Fino", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Pedro Ximénez", "Colombard", "Sauvignon Blanc", "Verdejo", "Malvasía Aromática", "Albillo Mayor", "Montúa", "Chardonnay", "Syrah", "Tempranillo", "Cabernet Sauvignon", "Cabernet Franc", "Petit Verdot", "Listán Prieto", "Mollar Cano", "Garnacha Tinta", "Graciano", "Merlot"]
+
+[[appellation]]
+name = "Costers del Segre"
+kind = "DO"
+# Costers del Segre: pliego de condiciones (MAPA file costers_del_segre_2025_01_28), section 6: recommended and authorized; Malvasia (riojana) o Subirat Parent = Malvasia Riojana, Ull de Llebre = Tempranillo, Monastrell o garrut. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/costers_del_segre_2025_01_28.pdf
+varieties = ["Macabeo", "Xarel·lo", "Parellada", "Garnacha Blanca", "Chardonnay", "Riesling", "Sauvignon Blanc", "Moscatel de Alejandría", "Malvasía Riojana", "Gewürztraminer", "Albariño", "Chenin Blanc", "Godello", "Moscatel de Grano Menudo", "Verdejo", "Viognier", "Picapoll", "Malvasía Aromática", "Garnacha Tinta", "Tempranillo", "Mazuelo", "Garnacha Tintorera", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Monastrell", "Trepat", "Pinot Noir", "Syrah", "Garnacha Peluda", "Gonfaus", "Malbec", "Petit Verdot", "Sumoll", "Pirene", "Marselan"]
+
+[[appellation]]
+name = "El Hierro"
+kind = "DO"
+# El Hierro: pliego de condiciones (MAPA file el_hierro_2011_01_01), section 6: 10 white and 6 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_hierro_2011_01_01.pdf
+# The grapes named in the minimum-degrees section are accepted too (author decision).
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Marmajuelo", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Vijiriega", "Baboso Blanco", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Listán Negro", "Negramoll", "Tintilla", "Baboso Negro", "Vijariego Negro", "Moscatel Negro", "Albillo Criollo", "Forastera Blanca", "Doradilla", "Verdello", "Breval", "Torrontés", "Malvasía Rosada", "Malvasía"]
+
+[[appellation]]
+name = "Empordà"
+kind = "DO"
+synonyms = ["Ampurdán", "Empordà-Costa Brava"]
+# Emporda: pliego de condiciones (MAPA file emporda_2025_07_24), section 6: recommended and authorized; Garnacha roja = Garnacha Gris, Samso = Mazuelo; its Malvasia is the generic one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/emporda_2025_07_24.pdf
+varieties = ["Garnacha Blanca", "Cariñena Blanca", "Macabeo", "Moscatel de Alejandría", "Chardonnay", "Gewürztraminer", "Malvasía", "Moscatel de Grano Menudo", "Picapoll", "Sauvignon Blanc", "Xarel·lo", "Mazuelo", "Cariñena Gris", "Garnacha Gris", "Garnacha Tinta", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Monastrell", "Tempranillo", "Syrah", "Garnacha Peluda"]
+
+[[appellation]]
+name = "Getariako Txakolina"
+kind = "DO"
+synonyms = ["Chacolí de Getaria", "Txakoli de Getaria"]
+# Getariako Txakolina: pliego de condiciones (MAPA file chacoli_getaria_2019_01_01),
+# section 6: 6 varieties, only Hondarrabi Beltza red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chacoli_getaria_2019_01_01.pdf
+varieties = ["Hondarrabi Zuri", "Hondarrabi Beltza", "Hondarrabi Zuri Zerratia", "Gros Manseng", "Riesling", "Chardonnay"]
+
+[[appellation]]
+name = "Gran Canaria"
+kind = "DO"
+# Gran Canaria: pliego de condiciones (MAPA file gran_canaria_2025_04_23), section 6: 17 white and 10 red; its red Merenzao o Tintilla is one variety here; it lists both Bruñal and Baboso Negro. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/gran_canaria_2025_04_23.pdf
+# Local grape names: Tintilla means Merenzao and Bruñal means Baboso Negro in this pliego.
+grape_names = { "Tintilla" = "Merenzao", "Bruñal" = "Baboso Negro" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Breval", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Merenzao", "Baboso Negro", "Listán Prieto", "Moscatel Negro", "Vijariego Negro"]
+
+[[appellation]]
+name = "Granada"
+kind = "DO"
+# Granada: pliego (MAPA file 2024-11-18), section F: 12 white and 10 red (the sparkling list repeats
+# some of them). Consulted 2026-12-09. Mapped: Vigiriego = Vijiriega, Palomino = Palomino Fino,
+# Jaen Blanco = Baladi.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/granada_2024_11_18.pdf
+varieties = ["Vijiriega", "Sauvignon Blanc", "Chardonnay", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Pedro Ximénez", "Palomino Fino", "Baladí", "Torrontés", "Blanca Gordal", "Macabeo", "Viognier", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Syrah", "Pinot Noir", "Monastrell", "Romé", "Petit Verdot"]
+
+[[appellation]]
+name = "Islas Canarias"
+kind = "DO"
+# Islas Canarias: pliego de condiciones (MAPA file islas_canarias_2021_07_27), section 6: 17 white and 15 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/islas_canarias_2021_07_27.pdf
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Breval", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Baboso Negro", "Cabernet Sauvignon", "Castellana Negra", "Listán Negro", "Listán Prieto", "Malvasía Rosada", "Merlot", "Moscatel Negro", "Negramoll", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Tintilla", "Vijariego Negro"]
+
+[[appellation]]
+name = "Jerez-Xérès-Sherry"
+kind = "DO"
+synonyms = ["Jerez", "Sherry"]
+# Jerez-Xeres-Sherry: pliego consolidated (MAPA file 2026-08-26), section F: Palomino, Listan Blanco
+# or Palomino Fino, Pedro Ximenez, Moscatel de Alejandria, Beba, Perruno and Vigiriega. Consulted
+# 2026-12-09. The generic Moscatel is not in it.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/jerez_2026_08_26.pdf
+varieties = ["Palomino Fino", "Pedro Ximénez", "Moscatel de Alejandría", "Beba", "Perruno", "Vijiriega"]
+
+[[appellation]]
+name = "Jumilla"
+kind = "DO"
+# Jumilla: pliego de condiciones, last modification Resolucion de 24 de febrero de 2025 (BOE 5/3/25),
+# section 6: 8 red and 10 white varieties, Monastrell the main one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/htm/pliego_de_condiciones_dop_jumilla_.pdf
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/htm/documento_unico_dop_jumilla_.pdf
+# Pliego names mapped to ours: Cencibel = Tempranillo, Garnacha = Garnacha Tinta. "Malvasia" is the
+# generic one, as written in the pliego. Moscatel de Alejandria and generic Moscatel are not in it.
+varieties = ["Monastrell", "Garnacha Tintorera", "Tempranillo", "Cabernet Sauvignon", "Garnacha Tinta", "Merlot", "Syrah", "Petit Verdot", "Airén", "Macabeo", "Pedro Ximénez", "Malvasía", "Chardonnay", "Sauvignon Blanc", "Moscatel de Grano Menudo", "Verdejo", "Merseguera", "Viognier"]
+
+[[appellation]]
+name = "La Gomera"
+kind = "DO"
+# La Gomera: pliego de condiciones (MAPA file la_gomera_2011_01_01), section 6: white (recommended + authorized; Baboso Blanco allowed only in existing vineyards) and red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_gomera_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Breval", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Listán Prieto", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "La Mancha"
+kind = "DO"
+# La Mancha: pliego de condiciones (MAPA file la_mancha_2025_11_20), section 6: 14 white and 15 red; Moravia dulce o Crujidera is one variety. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_mancha_2025_11_20.pdf
+varieties = ["Airén", "Albariño", "Chardonnay", "Gewürztraminer", "Macabeo", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Pedro Ximénez", "Riesling", "Sauvignon Blanc", "Torrontés", "Verdejo", "Viognier", "Bobal", "Cabernet Franc", "Cabernet Sauvignon", "Tempranillo", "Garnacha Tinta", "Garnacha Tintorera", "Graciano", "Malbec", "Mencía", "Merlot", "Monastrell", "Moravia Dulce", "Petit Verdot", "Pinot Noir", "Syrah"]
+
+[[appellation]]
+name = "La Palma"
+kind = "DO"
+# La Palma: pliego de condiciones (MAPA file la_palma_2011_01_01), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_palma_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Listán Prieto", "Moscatel Negro", "Vijariego Negro"]
+
+[[appellation]]
+name = "Lanzarote"
+kind = "DO"
+# Lanzarote: pliego de condiciones (MAPA file lanzarote_2025_01_13), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/lanzarote_2025_01_13.pdf
+varieties = ["Albillo Criollo", "Gual", "Malvasía Volcánica", "Moscatel de Alejandría", "Vijiriega", "Verdello", "Burrablanca", "Breval", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Listán Negro", "Negramoll", "Malvasía Rosada", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "León"
+kind = "DO"
+synonyms = ["Tierra de León"]
+# Leon: pliego de condiciones (MAPA file leon_2023_11_15), section 6: 3 white and 5 red (Negro Sauri added in 2023; it is Merenzao per the Castilla y Leon pliego). Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/leon_2023_11_15.pdf
+varieties = ["Verdejo", "Albarín Blanco", "Godello", "Prieto Picudo", "Mencía", "Merenzao", "Tempranillo", "Garnacha Tinta"]
+
+[[appellation]]
+name = "Manchuela"
+kind = "DO"
+# Manchuela: pliego de condiciones (MAPA file manchuela_2026_04_21), section 6: 12 white and 19 red; its Rojal tinta is the red Rojal; Frasco = Tinto Velasco, Pardillo = Marisancho. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/manchuela_2026_04_21.pdf
+varieties = ["Albillo Real", "Albillo Dorado", "Chardonnay", "Macabeo", "Garnacha Blanca", "Sauvignon Blanc", "Verdejo", "Pardillo", "Planta Nova", "Viognier", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Bobal", "Cabernet Sauvignon", "Tempranillo", "Garnacha Tinta", "Merlot", "Monastrell", "Moravia Dulce", "Syrah", "Garnacha Tintorera", "Malbec", "Moravia Agria", "Mazuelo", "Graciano", "Rojal", "Tinto Velasco", "Petit Verdot", "Cabernet Franc", "Pinot Noir", "Touriga Nacional"]
+
+[[appellation]]
+name = "Manzanilla-Sanlúcar de Barrameda"
+kind = "DO"
+synonyms = ["Manzanilla", "Manzanilla de Sanlúcar", "Sanlúcar de Barrameda"]
+# Manzanilla-Sanlucar: pliego consolidated by Orden de 13 de mayo de 2026 (BOJA 95, 20/05/2026),
+# section F: only Listan Blanco (= Palomino Fino) or Palomino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/manzanilla_san_lucar_2026_05_27.pdf
+varieties = ["Palomino Fino"]
+
+[[appellation]]
+name = "Mondéjar"
+kind = "DO"
+# Mondejar: pliego de condiciones (MAPA file mondejar_2022_10_20), section 6: 4 red and 7 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/mondejar_2022_10_20.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Syrah", "Merlot", "Airén", "Malvar", "Macabeo", "Torrontés", "Sauvignon Blanc", "Moscatel de Grano Menudo", "Verdejo"]
+
+[[appellation]]
+name = "Monterrei"
+kind = "DO"
+# Monterrei: pliego de condiciones (MAPA file monterrei_2025_09_12), section 6: 7 white and 5 red; Tempranillo known locally as Arauxa. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/monterrei_2025_09_12.pdf
+varieties = ["Albariño", "Blanca de Monterrei", "Caíño Blanco", "Dona Branca", "Godello", "Loureira", "Treixadura", "Caíño Tinto", "Mencía", "Merenzao", "Sousón", "Tempranillo"]
+
+[[appellation]]
+name = "Montilla-Moriles"
+kind = "DO"
+# Montilla-Moriles: pliego de condiciones (Consejo Regulador), section F: 10 white; Layren = Airén.
+# Consulted 2026-12-09.
+#   https://www.montillamoriles.es/Documents/PC_DO_Montilla_Moriles%20modificado.pdf
+varieties = ["Pedro Ximénez", "Airén", "Baladí", "Verdejo", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Torrontés", "Chardonnay", "Sauvignon Blanc", "Macabeo"]
+
+[[appellation]]
+name = "Montsant"
+kind = "DO"
+# Montsant: pliego de condiciones (MAPA file montsant_2022_09_14), section 6: 8 white and 9 red; Pansal = Xarel.lo, Garnacha roja o gris listed among the whites. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montsant_2022_09_14.pdf
+varieties = ["Chardonnay", "Garnacha Blanca", "Garnacha Gris", "Macabeo", "Moscatel de Grano Menudo", "Xarel·lo", "Parellada", "Picapoll", "Cabernet Sauvignon", "Mazuelo", "Garnacha Tinta", "Garnacha Peluda", "Merlot", "Monastrell", "Picapoll Tinto", "Syrah", "Tempranillo"]
+
+[[appellation]]
+name = "Málaga"
+kind = "DO"
+# Malaga: pliego (MAPA file 2019-01-01), section F: Pero Ximen (Pedro Ximenez), Moscatel de Malaga
+# (de Alejandria), Moscatel Morisco (de grano menudo), Lairen (= our Airen), Doradilla and Rome; the
+# preferred ones are Pero Ximen and the Moscateles. Matches the list below. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/malaga_2019_01_01.pdf
+varieties = ["Pedro Ximénez", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Airén", "Doradilla", "Romé"]
+
+[[appellation]]
+name = "Méntrida"
+kind = "DO"
+# Mentrida: pliego de condiciones (MAPA file mentrida_2022_15_12), section 6: 11 red and 7 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/mentrida_2022_15_12.pdf
+varieties = ["Garnacha Tinta", "Garnacha Peluda", "Garnacha Tintorera", "Moravia Agria", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Petit Verdot", "Cabernet Franc", "Graciano", "Albillo Real", "Macabeo", "Sauvignon Blanc", "Chardonnay", "Verdejo", "Moscatel de Grano Menudo", "Garnacha Blanca"]
+
+[[appellation]]
+name = "Navarra"
+kind = "DO"
+# Navarra: pliego de condiciones (MAPA file navarra_2024_10_11), section 6: 9 red and 7 white;
+# Garnacha Roja / Garnacha Gris = Garnacha Gris. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/navarra_2024_10_11.pdf
+varieties = ["Garnacha Tinta", "Tempranillo", "Graciano", "Mazuelo", "Merlot", "Cabernet Sauvignon", "Syrah", "Pinot Noir", "Garnacha Gris", "Chardonnay", "Garnacha Blanca", "Macabeo", "Malvasía", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Oneca"]
+
+[[appellation]]
+name = "Penedès"
+kind = "DO"
+# Penedes: pliego de condiciones (MAPA file penedes_2026_02_20), section 6: 17 white and 12 red; Subirat Parent = Malvasia Riojana, Malvasia de Sitges = Malvasia Aromatica, Ull de Llebre = Tempranillo, Samso = Mazuelo, Sumoi = Sumoll. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/penedes_2026_02_20.pdf
+varieties = ["Macabeo", "Xarel·lo", "Parellada", "Malvasía Riojana", "Garnacha Blanca", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Malvasía Aromática", "Chardonnay", "Sauvignon Blanc", "Riesling", "Gewürztraminer", "Chenin Blanc", "Sumoll Blanc", "Viognier", "Xarel·lo Rosado", "Forcada", "Tempranillo", "Garnacha Tinta", "Mazuelo", "Monastrell", "Sumoll", "Cabernet Sauvignon", "Merlot", "Pinot Noir", "Syrah", "Cabernet Franc", "Petit Verdot", "Moneu"]
+
+[[appellation]]
+name = "Pla de Bages"
+kind = "DO"
+# Pla de Bages: pliego de condiciones (MAPA file pla_de_bages_2024_09_13), section 6: recommended and authorized; Mando/Garro = Garro, Malvasia aromatica / Malvasia de Sitges is one variety. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pla_de_bages_2024_09_13.pdf
+varieties = ["Picapoll", "Macabeo", "Parellada", "Sauvignon Blanc", "Chardonnay", "Malvasía Aromática", "Gewürztraminer", "Garró", "Sumoll", "Garnacha Tinta", "Picapoll Tinto", "Mazuelo", "Merlot", "Cabernet Sauvignon", "Cabernet Franc", "Syrah", "Tempranillo"]
+
+[[appellation]]
+name = "Pla i Llevant"
+kind = "DO"
+# Pla i Llevant: pliego de condiciones (MAPA file pla_i_llevant_2025_12_23), section 6: 10 red and 9 white (Giro Ros listed among the whites); the generic Moscatel is not in it. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pla_i_llevant_2025_12_23.pdf
+varieties = ["Cabernet Sauvignon", "Callet", "Fogoneu", "Manto Negro", "Merlot", "Monastrell", "Pinot Noir", "Syrah", "Tempranillo", "Gorgollasa", "Chardonnay", "Macabeo", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Prensal Blanc", "Riesling", "Giró Ros", "Viognier"]
+
+[[appellation]]
+name = "Ribeira Sacra"
+kind = "DO"
+# Ribeira Sacra: pliego de condiciones (MAPA file ribeira_sacra_2025_03_12), section 6: main and secondary varieties; Branco lexitimo = Albarin Blanco, Mouraton = Juan Garcia. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeira_sacra_2025_03_12.pdf
+varieties = ["Godello", "Loureira", "Treixadura", "Dona Branca", "Albariño", "Torrontés", "Albarín Blanco", "Caíño Blanco", "Mencía", "Brancellao", "Merenzao", "Sousón", "Caíño Tinto", "Caíño Longo", "Caíño Bravo", "Garnacha Tintorera", "Juan García", "Tempranillo", "Gran Negro"]
+
+[[appellation]]
+name = "Ribeiro"
+kind = "DO"
+# Ribeiro: pliego de condiciones (MAPA file ribeiro_2025_12_04), section 6: main and secondary varieties; Branco lexitimo = Albarin Blanco. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeiro_2025_12_04.pdf
+varieties = ["Brancellao", "Caíño Bravo", "Caíño Longo", "Caíño Tinto", "Espadeiro", "Ferrón", "Mencía", "Merenzao", "Sousón", "Albariño", "Albilla do Avia", "Albarín Blanco", "Caíño Blanco", "Godello", "Lado", "Loureira", "Treixadura", "Torrontés", "Garnacha Tintorera", "Tempranillo", "Palomino Fino"]
+
+[[appellation]]
+name = "Ribera del Duero"
+kind = "DO"
+# Ribera del Duero: pliego de condiciones (MAPA file ribera_del_duero_2023_07_31), section 6: Tempranillo (Tinto Fino, Tinta del Pais), Cabernet Sauvignon, Garnacha Tinta, Malbec, Merlot and Albillo Mayor; matches the list below. Interleaved vines on plots planted before 1982 are an exception and not listed. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribera_del_duero_2023_07_31.pdf
+# Also allowed, only as vines interleaved on plots planted before 21 July 1982: Alarije (Pirules), Pirule (Jaen),
+# Valenciana (Bobal), Garnacha Tintorera, Chasselas Dore and Monastrell. Included at the author's request.
+# "Pirule (Jaen)" in the pliego is not added: Pirule is not a grape (author decision).
+varieties = ["Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Merlot", "Malbec", "Albillo Mayor", "Malvasía Riojana", "Bobal", "Garnacha Tintorera", "Chasselas Doré", "Monastrell"]
+
+[[appellation]]
+name = "Ribera del Guadiana"
+kind = "DO"
+# Ribera del Guadiana: pliego de condiciones (MAPA file ribera_del_guadiana_2023_06_19), section 6.1/6.2: 21 white and 17 red; Alarije = Malvasia Riojana, Ciguente = Dona Branca, Eva o Beba = Beba. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribera_del_guadiana_2023_06_19.pdf
+# Cayetana Blanca and Pardina are two varieties (RD 1338/2018, annex XXI, Extremadura).
+grape_names = { "Jaén Blanco" = "Pardina" }
+varieties = ["Malvasía Riojana", "Borba", "Pardina", "Dona Branca", "Macabeo", "Chardonnay", "Montúa", "Beba", "Malvar", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Perruno", "Sauvignon Blanc", "Pedro Ximénez", "Verdejo", "Antão Vaz", "Arinto", "Fernão Pires", "Colombard", "Xarel·lo", "Bobal", "Cabernet Sauvignon", "Graciano", "Garnacha Tinta", "Garnacha Tintorera", "Jaén Tinto", "Mazuelo", "Merlot", "Monastrell", "Pinot Noir", "Petit Verdot", "Syrah", "Tempranillo", "Touriga Nacional", "Castelão", "Trincadeira", "Malbec", "Cayetana Blanca"]
+
+[[appellation]]
+name = "Ribera del Júcar"
+kind = "DO"
+# Ribera del Jucar: pliego de condiciones (MAPA file ribera_del_jucar_2021_08_06), section 6: 10 red and 7 white; Pardillo o Marisancho. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribera_del_jucar_2021_08_06.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Bobal", "Petit Verdot", "Cabernet Franc", "Garnacha Tinta", "Garnacha Tintorera", "Monastrell", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Airén", "Macabeo", "Verdejo", "Pardillo", "Chardonnay"]
+
+[[appellation]]
+name = "Rueda"
+kind = "DO"
+# Rueda: pliego de condiciones (MAPA file rueda_2025_06_12), section 6: 11 white and 7 red; Bruñal = Albarín Tinto; main: Verdejo, Sauvignon Blanc, Viura, Chardonnay, Viognier, Tempranillo, Cenicienta. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/rueda_2025_06_12.pdf
+varieties = ["Verdejo", "Sauvignon Blanc", "Macabeo", "Palomino Fino", "Chardonnay", "Viognier", "Riesling", "Garnacha Blanca", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Gewürztraminer", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Garnacha Tinta", "Syrah", "Cenicienta", "Albarín Tinto"]
+
+[[appellation]]
+name = "Rías Baixas"
+kind = "DO"
+# Rias Baixas: pliego de condiciones (MAPA file rias_baixas_2024_09_30), section 6: 7 white and 8 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/rias_baixas_2024_09_30.pdf
+varieties = ["Albariño", "Treixadura", "Loureira", "Caíño Blanco", "Torrontés", "Godello", "Ratiño", "Caíño Tinto", "Espadeiro", "Loureiro Tinto", "Sousón", "Mencía", "Brancellao", "Pedral", "Castañal"]
+
+[[appellation]]
+name = "Sierras de Málaga"
+kind = "DO"
+# Sierras de Malaga: pliego (MAPA file 2024-10-29), section F: 21 white and 19 red. Consulted
+# 2026-12-09. Mapped: Lairen = Airen, Moscatel Morisco = Moscatel de Grano Menudo, Pero Ximen =
+# Pedro Ximenez, Pardina (Jaen Blanco) = Pardina, Vijariego Blanco = Vijiriega, Blaufrankisch = Blauer Limberger.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/sierras_de_malaga_2024_10_29.pdf
+# Tintilla de Rota is its own variety (RD 1338/2018, annex XXI, Andalucía).
+grape_names = { "Jaén Blanco" = "Pardina" }
+varieties = ["Chardonnay", "Colombard", "Doradilla", "Gewürztraminer", "Garnacha Blanca", "Airén", "Macabeo", "Malvasía Aromática", "Montúa", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Pardina", "Pedro Ximénez", "Perruno", "Riesling", "Sauvignon Blanc", "Verdejo", "Vermentino", "Vijiriega", "Viognier", "Blauer Limberger", "Cabernet Franc", "Cabernet Sauvignon", "Garnacha Tinta", "Garnacha Tintorera", "Graciano", "Jaén Tinto", "Malbec", "Melonera", "Merlot", "Monastrell", "Moscatel Negro", "Petit Verdot", "Pinot Noir", "Romé", "Tempranillo", "Tinto Velasco", "Syrah", "Tintilla de Rota"]
+
+[[appellation]]
+name = "Somontano"
+kind = "DO"
+# Somontano: pliego de condiciones (MAPA file somontano_2011_01_01), section 6: 8 red and 7 white; matches the list below. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/somontano_2011_01_01.pdf
+varieties = ["Garnacha Tinta", "Cabernet Sauvignon", "Tempranillo", "Merlot", "Syrah", "Moristel", "Parraleta", "Pinot Noir", "Gewürztraminer", "Chardonnay", "Sauvignon Blanc", "Riesling", "Alcañón", "Garnacha Blanca", "Macabeo"]
+
+[[appellation]]
+name = "Tacoronte-Acentejo"
+kind = "DO"
+# Tacoronte-Acentejo: pliego de condiciones (MAPA file tacoronte-acentejo_2024_12_30), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tacoronte-acentejo_2024_12_30.pdf
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Breval", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Listán Prieto", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "Tarragona"
+kind = "DO"
+# Tarragona: pliego de condiciones (MAPA file tarragona_2023_09_05), section 6: 13 white and 10 red; Subirant pariente o malvasia = Malvasia Riojana, Cartoixa = Xarel.lo, Malvasia de Sitges o Grossa = Malvasia Aromatica. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tarragona_2023_09_05.pdf
+varieties = ["Chardonnay", "Garnacha Blanca", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Parellada", "Sauvignon Blanc", "Malvasía Riojana", "Macabeo", "Xarel·lo", "Xarel·lo Rosado", "Sumoll Blanc", "Vinyater", "Malvasía Aromática", "Cabernet Sauvignon", "Garnacha Tinta", "Merlot", "Monastrell", "Pinot Noir", "Mazuelo", "Sumoll", "Syrah", "Trepat", "Tempranillo"]
+
+[[appellation]]
+name = "Terra Alta"
+kind = "DO"
+# Terra Alta: pliego de condiciones (MAPA file terra_alta_2020_04_03), section 6: recommended and authorized; Garnacha negra = Garnacha Tinta, Samso = Mazuelo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/terra_alta_2020_04_03.pdf
+varieties = ["Garnacha Blanca", "Macabeo", "Parellada", "Chardonnay", "Chenin Blanc", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Pedro Ximénez", "Sauvignon Blanc", "Viognier", "Garnacha Tinta", "Garnacha Peluda", "Mazuelo", "Cabernet Franc", "Cabernet Sauvignon", "Garnacha Tintorera", "Merlot", "Morenillo", "Syrah", "Tempranillo"]
+
+[[appellation]]
+name = "Tierra del Vino de Zamora"
+kind = "DO"
+# Tierra del Vino de Zamora: pliego de condiciones (MAPA file tierradel_vino_de_zamora_2011_01_01), section 6: 6 white and 3 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tierradel_vino_de_zamora_2011_01_01.pdf
+varieties = ["Dona Branca", "Moscatel de Grano Menudo", "Verdejo", "Godello", "Albillo Real", "Palomino Fino", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon"]
+
+[[appellation]]
+name = "Toro"
+kind = "DO"
+# Toro: pliego de condiciones (MAPA file toro_2025_01_03), section 6: 4 white and 2 red; Tinta de Toro = Tempranillo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/toro_2025_01_03.pdf
+varieties = ["Dona Branca", "Verdejo", "Moscatel de Grano Menudo", "Albillo Real", "Tempranillo", "Garnacha Tinta"]
+
+[[appellation]]
+name = "Uclés"
+kind = "DO"
+# Ucles: pliego de condiciones (MAPA file ucles_2025_09_05), section 6: 12 red and 8 white; Viogner = Viognier. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ucles_2025_09_05.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Garnacha Tinta", "Cabernet Franc", "Mazuelo", "Malbec", "Petit Verdot", "Tinto Velasco", "Graciano", "Touriga Nacional", "Verdejo", "Chardonnay", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Macabeo", "Airén", "Viognier", "Albariño"]
+
+# Utiel-Requena: pliego de condiciones (MAPA, 2023-05-09), section 6: 12 red and 14 white varieties,
+# https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf
+# the same as https://utielrequena.org/. "Tardana" is Planta Nova.
+[[appellation]]
+name = "Utiel-Requena"
+kind = "DO"
+# Utiel-Requena: pliego de condiciones (MAPA file utiel-requena_2023_05_09), section 6: 12 red and
+# 14 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf
+varieties = ["Bobal", "Tempranillo", "Garnacha Tinta", "Garnacha Tintorera", "Cabernet Sauvignon", "Merlot", "Syrah", "Pinot Noir", "Petit Verdot", "Cabernet Franc", "Graciano", "Monastrell", "Macabeo", "Merseguera", "Planta Nova", "Chardonnay", "Sauvignon Blanc", "Parellada", "Verdejo", "Moscatel de Grano Menudo", "Viognier", "Xarel·lo", "Godello", "Garnacha Blanca", "Albariño", "Tortosí"]
+
+[[appellation]]
+name = "Valdeorras"
+kind = "DO"
+# Valdeorras: pliego de condiciones (MAPA file valdeorras_2024_12_04), section 6: 8 white and 11 red; Arauxa = Tempranillo, Albarello = Brancellao, Mouraton = Juan Garcia, Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdeorras_2024_12_04.pdf
+varieties = ["Godello", "Loureira", "Treixadura", "Dona Branca", "Albariño", "Torrontés", "Lado", "Palomino Fino", "Mencía", "Tempranillo", "Brancellao", "Merenzao", "Sousón", "Caíño Tinto", "Espadeiro", "Ferrón", "Gran Negro", "Garnacha Tintorera", "Juan García"]
+
+[[appellation]]
+name = "Valdepeñas"
+kind = "DO"
+# Valdepenas: pliego de condiciones (MAPA file valdepenas_2019_09_03), section 6: 6 white and 6 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdepenas_2019_09_03.pdf
+varieties = ["Airén", "Macabeo", "Chardonnay", "Sauvignon Blanc", "Moscatel de Grano Menudo", "Verdejo", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Merlot", "Syrah", "Petit Verdot"]
+
+# Valencia: https://vinovalencia.org/ (Consejo Regulador, "Variedades de uva"), consulted 2026-12-09: 38 of
+# its 39 varieties are named and all are here; Garnacha Tinta is kept as the likely 39th. Its
+# "Mandó" is our Garró. Here "Malvasía" is the generic one (not the Riojana). The pliego was not
+# found on the site: confirm against it.
+[[appellation]]
+name = "Valencia"
+kind = "DO"
+# Valencia: pliego de condiciones (MAPA file valencia_2024_09_20), section 6: 20 red and 19 white;
+# Alarije (Subirat Parent) = Malvasía Riojana, Mandó = Garró. The generic Moscatel is named elsewhere
+# in the pliego, so it stays; the generic Malvasía is not. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valencia_2024_09_20.pdf
+varieties = ["Albariño", "Chardonnay", "Garnacha Blanca", "Gewürztraminer", "Macabeo", "Malvasía Riojana", "Merseguera", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Planta Fina de Pedralba", "Planta Nova", "Pedro Ximénez", "Riesling", "Sauvignon Blanc", "Semillon", "Tortosí", "Verdejo", "Verdil", "Viognier", "Bobal", "Bonicaire", "Cabernet Sauvignon", "Cabernet Franc", "Forcallà", "Garnacha Tinta", "Graciano", "Garró", "Marselan", "Malbec", "Mencía", "Merlot", "Miguel del Arco", "Monastrell", "Mazuelo", "Petit Verdot", "Pinot Noir", "Syrah", "Tempranillo", "Garnacha Tintorera", "Moscatel"]
+
+[[appellation]]
+name = "Valle de Güímar"
+kind = "DO"
+# Valle de Guimar: pliego de condiciones (MAPA file valle_de_guimar_2011_01_01), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valle_de_guimar_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Listán Prieto", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "Valle de la Orotava"
+kind = "DO"
+# Valle de la Orotava: pliego de condiciones (MAPA file valle_de_la_orotava_2011_01_01), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valle_de_la_orotava_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Breval", "Burrablanca", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Cabernet Sauvignon", "Listán Prieto", "Merlot", "Moscatel Negro", "Pinot Noir", "Ruby Cabernet", "Syrah", "Tempranillo", "Vijariego Negro"]
+
+[[appellation]]
+name = "Vinos de Madrid"
+kind = "DO"
+synonyms = ["Madrid"]
+# Vinos de Madrid: pliego de condiciones (MAPA file vinos_de_madrid_2024_10_25), section 6: 9 white and
+# 9 red varieties. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vinos_de_madrid_2024_10_25.pdf
+# Local grape names: Albillo (sparkling section) is Albillo Real; Negral is Garnacha Tintorera.
+grape_names = { "Albillo" = "Albillo Real", "Negral" = "Garnacha Tintorera" }
+varieties = ["Malvar", "Albillo Real", "Airén", "Macabeo", "Torrontés", "Parellada", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Garnacha Blanca", "Tempranillo", "Garnacha Tinta", "Merlot", "Cabernet Sauvignon", "Syrah", "Petit Verdot", "Graciano", "Garnacha Tintorera", "Listán Prieto"]
+
+[[appellation]]
+name = "Ycoden-Daute-Isora"
+kind = "DO"
+# Ycoden-Daute-Isora: pliego de condiciones (MAPA file ycoden-daute-isora_2011_01_01), section 6. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ycoden-daute-isora_2011_01_01.pdf
+# Local grape names: Albillo means Albillo Criollo in this pliego.
+grape_names = { "Albillo" = "Albillo Criollo" }
+varieties = ["Albillo Criollo", "Marmajuelo", "Forastera Blanca", "Doradilla", "Gual", "Malvasía Aromática", "Malvasía Volcánica", "Moscatel de Alejandría", "Sabro", "Verdello", "Vijiriega", "Baboso Blanco", "Palomino Fino", "Pedro Ximénez", "Torrontés", "Castellana Negra", "Listán Negro", "Malvasía Rosada", "Negramoll", "Tintilla", "Baboso Negro", "Moscatel Negro", "Vijariego Negro"]
+
+[[appellation]]
+name = "Yecla"
+kind = "DO"
+# Yecla: pliego de condiciones, revision 3 (03/03/2023), section 6: 8 red and 8 white, Monastrell the
+# main one. "Malvasia Aromatica Malvasia de Sitges" = Malvasía Aromática. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/yecla_2024_02_22.pdf
+varieties = ["Monastrell", "Tempranillo", "Cabernet Sauvignon", "Syrah", "Merlot", "Garnacha Tinta", "Garnacha Tintorera", "Petit Verdot", "Macabeo", "Airén", "Merseguera", "Malvasía Aromática", "Chardonnay", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Verdejo", "Viognier"]
+
+# --- VC: Vino de Calidad con Indicación Geográfica -------------------------
+
+[[appellation]]
+name = "Cangas"
+kind = "VC"
+# Cangas: pliego de condiciones (MAPA file cangas_2019_01_01), section 6: 8 red and 6 white; preferred: Albarin Tinto, Carrasquin, Verdejo Negro, Mencia and Albarin Blanco. Picapoll Blanco o Extra = Picapoll. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cangas_2019_01_01.pdf
+varieties = ["Albarín Tinto", "Carrasquín", "Garnacha Tintorera", "Mencía", "Merlot", "Pinot Noir", "Syrah", "Verdejo Negro", "Albarín Blanco", "Albillo Mayor", "Godello", "Gewürztraminer", "Moscatel de Grano Menudo", "Picapoll"]
+
+[[appellation]]
+name = "Cebreros"
+kind = "VC"
+# Cebreros: pliego de condiciones (MAPA file cebreros_2024_10_10), section 6: 1 white and 3 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cebreros_2024_10_10.pdf
+varieties = ["Albillo Real", "Garnacha Tinta", "Garnacha Tintorera", "Tempranillo"]
+
+[[appellation]]
+name = "Lebrija"
+kind = "VC"
+# Lebrija: pliego "Vino de Calidad de Lebrija" (MAPA file 2021-09-14), section F: 4 white (Palomino and
+# Palomino Fino the main ones) and 6 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/lebrija_2021_09_14.pdf
+# Tintilla de Rota is its own variety (RD 1338/2018, annex XXI, Andalucía).
+varieties = ["Moscatel de Alejandría", "Palomino Fino", "Sauvignon Blanc", "Cabernet Sauvignon", "Syrah", "Tempranillo", "Merlot", "Petit Verdot", "Tintilla de Rota"]
+
+[[appellation]]
+name = "Sierra de Salamanca"
+kind = "VC"
+# Sierra de Salamanca: pliego de condiciones (MAPA file sierra_de_salamanca_2020_11_20), section 6: 4 white and 3 red; Viura = Macabeo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/sierra_de_salamanca_2020_11_20.pdf
+varieties = ["Macabeo", "Moscatel de Grano Menudo", "Palomino Fino", "Rufete Serrano Blanco", "Rufete", "Garnacha Tinta", "Tempranillo"]
+
+[[appellation]]
+name = "Valles de Benavente"
+kind = "VC"
+# Valles de Benavente: pliego de condiciones (MAPA file valles_de_benavente_2011_01_01), section 6: 2 white and 5 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valles_de_benavente_2011_01_01.pdf
+varieties = ["Verdejo", "Dona Branca", "Prieto Picudo", "Tempranillo", "Mencía", "Garnacha Tinta", "Cabernet Sauvignon"]
+
+[[appellation]]
+name = "Valtiendas"
+kind = "VC"
+# Valtiendas: pliego de condiciones (MAPA file valtiendas_2019_01_01), section 6: 1 white and 5 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valtiendas_2019_01_01.pdf
+varieties = ["Albillo Mayor", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Merlot", "Syrah"]
+
+# --- VP: Vino de Pago ------------------------------------------------------
+
+[[appellation]]
+name = "Abadía Retuerta"
+kind = "VP"
+# Abadia Retuerta: pliego de condiciones (MAPA file abadia_retuerta_2022_10_11), section 6: 10 red and 6 white; Garnacha = Garnacha Tinta; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/abadia_retuerta_2022_10_11.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Syrah", "Merlot", "Garnacha Tinta", "Graciano", "Malbec", "Cabernet Franc", "Pinot Noir", "Petit Verdot", "Sauvignon Blanc", "Gewürztraminer", "Riesling", "Godello", "Albillo Mayor", "Verdejo"]
+
+[[appellation]]
+name = "Bolandín"
+kind = "VP"
+# Bolandin: pliego de condiciones, version April 2025, section 6: 4 red and 3 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bolandin_2025_05_11.pdf
+varieties = ["Cabernet Sauvignon", "Merlot", "Tempranillo", "Syrah", "Chardonnay", "Sauvignon Blanc", "Moscatel de Grano Menudo"]
+
+[[appellation]]
+name = "Dehesa Peñalba"
+kind = "VP"
+# Dehesa Penalba: pliego de condiciones (MAPA file dehesa_penalba_2022_07_28), section 6: 4 red varieties only; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/dehesa_penalba_2022_07_28.pdf
+varieties = ["Cabernet Sauvignon", "Merlot", "Tempranillo", "Syrah"]
+
+[[appellation]]
+name = "Urueña"
+kind = "VP"
+# Uruena: pliego de condiciones (MAPA file uruena_2022_05_24), section 6: 4 red varieties; Tinta del Pais and Tinta de Toro = Tempranillo; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/uruena_2022_05_24.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah"]
+
+[[appellation]]
+name = "Río Negro"
+kind = "VP"
+# Rio Negro: pliego de condiciones (MAPA file rio_negro_2024_11_21), section 6: 5 red and 1 white; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/rio_negro_2024_11_21.pdf
+varieties = ["Tempranillo", "Tinto Fragoso", "Syrah", "Cabernet Sauvignon", "Merlot", "Gewürztraminer"]
+
+[[appellation]]
+name = "Rosalejo"
+kind = "VP"
+# Rosalejo: pliego de condiciones (MAPA file rosalejo_2023_05_09), section 6: 3 red; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/rosalejo_2023_05_09.pdf
+varieties = ["Syrah", "Tempranillo", "Garnacha Tinta"]
+
+[[appellation]]
+name = "Aylés"
+kind = "VP"
+# Ayles: pliego de condiciones (MAPA file ayles_2025_11_11), section 6: 5 varieties. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ayles_2025_11_11.pdf
+varieties = ["Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Syrah", "Chardonnay", "Merlot"]
+
+[[appellation]]
+name = "Calzadilla"
+kind = "VP"
+# Calzadilla: pliego de condiciones (MAPA file calzadilla_2011_01_01), section 6: 4 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/calzadilla_2011_01_01.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Garnacha Tinta", "Syrah"]
+
+[[appellation]]
+name = "Campo de la Guardia"
+kind = "VP"
+# Campo de la Guardia: pliego de condiciones (MAPA file campo_de_la_guardia_2011_01_01), section 6: 6 red and 1 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/campo_de_la_guardia_2011_01_01.pdf
+varieties = ["Cabernet Sauvignon", "Syrah", "Merlot", "Tempranillo", "Malbec", "Petit Verdot", "Chardonnay"]
+
+[[appellation]]
+name = "Casa del Blanco"
+kind = "VP"
+# Casa del Blanco: pliego de condiciones (MAPA file casa_del_blanco_2020_10_19), section 6: 8 red and 3 white; Garnacha = Garnacha Tinta. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/casa_del_blanco_2020_10_19.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Petit Verdot", "Malbec", "Cabernet Franc", "Garnacha Tinta", "Sauvignon Blanc", "Chardonnay", "Airén"]
+
+[[appellation]]
+name = "Chozas Carrascal"
+kind = "VP"
+# Chozas Carrascal: pliego de condiciones (MAPA, 2020-05-11), section 6: 8 red and 3 white varieties,
+# https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chozas_carrascal_2020_05_11.pdf
+# consulted 2026-12-09.
+varieties = ["Bobal", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Merlot", "Syrah", "Cabernet Franc", "Monastrell", "Chardonnay", "Sauvignon Blanc", "Macabeo"]
+
+[[appellation]]
+name = "Dehesa del Carrizal"
+kind = "VP"
+# Dehesa del Carrizal: pliego de condiciones (MAPA file dehesa_del_carrizal_2019_01_01), section 6: 5 red and 1 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/dehesa_del_carrizal_2019_01_01.pdf
+varieties = ["Cabernet Sauvignon", "Syrah", "Merlot", "Tempranillo", "Petit Verdot", "Chardonnay"]
+
+[[appellation]]
+name = "Dominio de Valdepusa"
+kind = "VP"
+# Dominio de Valdepusa: pliego de condiciones (MAPA file dominio_de_valdepusa_2019_01_01), section f: 5 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/dominio_de_valdepusa_2019_01_01.pdf
+varieties = ["Syrah", "Cabernet Sauvignon", "Petit Verdot", "Merlot", "Graciano"]
+
+[[appellation]]
+name = "El Terrerazo"
+kind = "VP"
+# El Terrerazo: pliego de condiciones (MAPA file el_terrerazo_2011_01_01), section 6: 6 red, no white.
+# Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_terrerazo_2011_01_01.pdf
+varieties = ["Bobal", "Tempranillo", "Syrah", "Cabernet Sauvignon", "Merlot", "Garnacha Tinta"]
+
+[[appellation]]
+name = "El Vicario"
+kind = "VP"
+# El Vicario: pliego de condiciones (MAPA file el_vicario_2020_10_19), section 6: 7 red and 2 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_vicario_2020_10_19.pdf
+varieties = ["Chardonnay", "Sauvignon Blanc", "Tempranillo", "Garnacha Tinta", "Graciano", "Syrah", "Cabernet Sauvignon", "Merlot", "Petit Verdot"]
+
+[[appellation]]
+name = "Finca Élez"
+kind = "VP"
+# Finca Elez: pliego de condiciones (MAPA file finca_elez_2023_07_13), section 6: 4 red and 2 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/finca_elez_2023_07_13.pdf
+varieties = ["Chardonnay", "Viognier", "Cabernet Sauvignon", "Merlot", "Tempranillo", "Syrah"]
+
+[[appellation]]
+name = "Guijoso"
+kind = "VP"
+# Guijoso: pliego de condiciones (MAPA file guijoso_2011_01_01), section 6: 4 red and 2 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/guijoso_2011_01_01.pdf
+varieties = ["Chardonnay", "Sauvignon Blanc", "Cabernet Sauvignon", "Merlot", "Syrah", "Tempranillo"]
+
+[[appellation]]
+name = "La Jaraba"
+kind = "VP"
+# La Jaraba: pliego de condiciones (MAPA file la_jaraba_2020_10_19), section 6: 4 red and 1 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_jaraba_2020_10_19.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Graciano", "Sauvignon Blanc"]
+
+[[appellation]]
+name = "Los Balagueses"
+kind = "VP"
+# Los Balagueses: pliego de condiciones (MAPA file los_balagueses_2024_10_29), section 6: 5 red and
+# 3 white; Tardana = Planta Nova. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/los_balagueses_2024_10_29.pdf
+varieties = ["Merlot", "Syrah", "Garnacha Tintorera", "Tempranillo", "Bobal", "Chardonnay", "Sauvignon Blanc", "Planta Nova"]
+
+[[appellation]]
+name = "Los Cerrillos"
+kind = "VP"
+# Los Cerrillos: pliego de condiciones (MAPA file los_cerrillos_2020_10_19), section 6: 4 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/los_cerrillos_2020_10_19.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Syrah", "Petit Verdot"]
+
+[[appellation]]
+name = "Pago de Arínzano"
+kind = "VP"
+synonyms = ["Arínzano"]
+# Pago de Arinzano: pliego de condiciones, version April 2025, section 6: 3 red and 1 white.
+# Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_de_arinzano_2026_02_05.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Chardonnay"]
+
+[[appellation]]
+name = "Pago de Otazu"
+kind = "VP"
+synonyms = ["Otazu"]
+# Pago de Otazu: pliego de condiciones, version June 2025, section 6: 3 red and 1 white.
+# Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_de_otazu_2026_04_22.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Chardonnay"]
+
+[[appellation]]
+name = "Pago de Tharsys"
+kind = "VP"
+# Pago de Tharsys: pliego de condiciones (MAPA file tharsis_2025_10_02), section 6: 4 red and 3 white;
+# its Garnacha is Garnacha Tinta. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tharsis_2025_10_02.pdf
+varieties = ["Merlot", "Bobal", "Garnacha Tinta", "Cabernet Franc", "Chardonnay", "Albariño", "Xarel·lo"]
+
+[[appellation]]
+name = "Pago Florentino"
+kind = "VP"
+# Pago Florentino: pliego de condiciones (MAPA file pago_florentino_2011_01_01), section 6: 3 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_florentino_2011_01_01.pdf
+varieties = ["Tempranillo", "Syrah", "Petit Verdot"]
+
+[[appellation]]
+name = "Prado de Irache"
+kind = "VP"
+# Prado de Irache: pliego de condiciones, version June 2025, section 6: 6 red, no white.
+# Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/prado_de_irache_2025_11_06.pdf
+varieties = ["Tempranillo", "Cabernet Sauvignon", "Merlot", "Graciano", "Mazuelo", "Garnacha Tinta"]
+
+[[appellation]]
+name = "Vallegarcía"
+kind = "VP"
+# Vallegarcia: pliego de condiciones (MAPA file vallegarcia_2021_12_20), section 6: 8 red and 1 white; Mazuela o Cariñena = Mazuelo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vallegarcia_2021_12_20.pdf
+varieties = ["Viognier", "Syrah", "Merlot", "Cabernet Sauvignon", "Cabernet Franc", "Petit Verdot", "Garnacha Tinta", "Mazuelo", "Monastrell"]
+
+[[appellation]]
+name = "Vera de Estenas"
+kind = "VP"
+# Vera de Estenas: pliego de condiciones (MAPA file vera_de_estenas_2019_11_11), section 6: 4 red and
+# 1 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vera_de_estenas_2019_11_11.pdf
+varieties = ["Bobal", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Chardonnay"]
+
+# --- IGP: Vino de la Tierra ------------------------------------------------
+
+[[appellation]]
+name = "3 Riberas"
+kind = "IGP"
+synonyms = ["Tres Riberas"]
+# 3 Riberas: pliego de condiciones, version May 2025, section 6: 14 red and 21 white.
+# "Albillo Mayor (Turruntes)" = Albillo Mayor, Mazuela = Mazuelo, Petit Courbu = Hondarrabi Zuri Zerratia. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/3_riberas_2026_03_11.pdf
+varieties = ["Cabernet Sauvignon", "Garnacha Tinta", "Graciano", "Merlot", "Tempranillo", "Syrah", "Mazuelo", "Pinot Noir", "Monastrell", "Bobal", "Maturana Tinta", "Cabernet Franc", "Malbec", "Petit Verdot", "Chardonnay", "Moscatel de Grano Menudo", "Garnacha Blanca", "Sauvignon Blanc", "Macabeo", "Malvasía Riojana", "Xarel·lo", "Parellada", "Riesling", "Gewürztraminer", "Maturana Blanca", "Tempranillo Blanco", "Verdejo", "Albillo Mayor", "Albariño", "Gros Manseng", "Hondarrabi Zuri", "Hondarrabi Zuri Zerratia", "Petit Manseng", "Viognier", "Oneca"]
+
+[[appellation]]
+name = "Altiplano de Sierra Nevada"
+kind = "IGP"
+# Altiplano de Sierra Nevada: pliego de condiciones (MAPA file altiplano_de_sierra_nevada_2014_06_27), section F: 10 white, 10 red; Baladi Verdejo = Baladí, Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/altiplano_de_sierra_nevada_2014_06_27.pdf
+varieties = ["Chardonnay", "Baladí", "Airén", "Torrontés", "Palomino Fino", "Pedro Ximénez", "Macabeo", "Sauvignon Blanc", "Vijiriega", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Tempranillo", "Monastrell", "Garnacha Tinta", "Cabernet Franc", "Cabernet Sauvignon", "Pinot Noir", "Merlot", "Syrah", "Romé", "Petit Verdot"]
+
+[[appellation]]
+name = "Bailén"
+kind = "IGP"
+# Bailen: pliego de condiciones (MAPA file bailen_2014_06_27), section F: preferred: Molinera de Bailen; others authorized: 3 red and Pedro Ximenez. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/bailen_2014_06_27.pdf
+varieties = ["Molinera de Bailén", "Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Pedro Ximénez"]
+
+[[appellation]]
+name = "Bajo Aragón"
+kind = "IGP"
+# Bajo Aragon: pliego de condiciones (MAPA file bajo_aragon_2017_03_25), section F: 7 red and 3 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/bajo_aragon_2017_03_25.pdf
+varieties = ["Cabernet Sauvignon", "Derechero", "Garnacha Tinta", "Mazuelo", "Merlot", "Syrah", "Tempranillo", "Chardonnay", "Garnacha Blanca", "Macabeo"]
+
+[[appellation]]
+name = "Barbanza e Iria"
+kind = "IGP"
+synonyms = ["Barbanza-Iria"]
+# Barbanza e Iria: pliego de condiciones (MAPA file barbanza_e_iria_2024_09_30), section 6: 9 white and 7 red; Albarin blanco = Branco lexitimo, Chenin blanc = Agudelo. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/barbanza_e_iria_2024_09_30.pdf
+varieties = ["Albariño", "Caíño Blanco", "Godello", "Loureira", "Treixadura", "Albarín Blanco", "Chenin Blanc", "Torrontés", "Ratiño", "Brancellao", "Caíño Tinto", "Espadeiro", "Loureiro Tinto", "Mencía", "Sousón", "Merenzao"]
+
+[[appellation]]
+name = "Betanzos"
+kind = "IGP"
+# Betanzos: pliego de condiciones (MAPA file betanzos_2018_12_21), section 6: 4 white and 5 red; Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/betanzos_2018_12_21.pdf
+varieties = ["Godello", "Albarín Blanco", "Chenin Blanc", "Palomino Fino", "Mencía", "Brancellao", "Merenzao", "Gran Negro", "Garnacha Tintorera"]
+
+[[appellation]]
+name = "Campo de Cartagena"
+kind = "IGP"
+# Campo de Cartagena: pliego de condiciones, revision 1 (28.11.2011), section 6: 7 red and 6 white. The
+# section also names the varieties it removed; those are left out. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/campo_de_cartagena_2014_06_27.pdf
+varieties = ["Merseguera", "Macabeo", "Chardonnay", "Malvasía", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Garnacha Tinta", "Monastrell", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Petit Verdot", "Syrah"]
+
+[[appellation]]
+name = "Castelló"
+kind = "IGP"
+synonyms = ["Castellón"]
+# Castelló: pliego de condiciones (MAPA, 2018-10-18), section 6: 17 red and 19 white varieties.
+# https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castello_2018_10_18.pdf
+# https://igpcastello.com/ (checked 2026-12-09) lists no varieties; its news of 2024-07-24 says a new
+# pliego for the move to DOP was approved and filed, with "prioritarias" and "complementarias"
+# varieties, not yet published: re-check when it is.
+# Pliego names mapped to ours: Subirat = Malvasía Riojana, Exquitsagos o Verdosilla = Merseguera,
+# Forcallat tinta = Forcallà, "Airen o Forcallat blanca" = Airén and Forcallat Blanca (both kept).
+varieties = ["Bobal", "Cabernet Sauvignon", "Garnacha Tinta", "Garnacha Tintorera", "Merlot", "Monastrell", "Pinot Noir", "Tempranillo", "Bonicaire", "Syrah", "Cabernet Franc", "Malbec", "Mazuelo", "Forcallà", "Graciano", "Mencía", "Petit Verdot", "Chardonnay", "Malvasía Riojana", "Merseguera", "Moscatel de Alejandría", "Pedro Ximénez", "Planta Fina de Pedralba", "Macabeo", "Airén", "Forcallat Blanca", "Planta Nova", "Sauvignon Blanc", "Tortosí", "Verdil", "Gewürztraminer", "Moscatel de Grano Menudo", "Verdejo", "Viognier", "Riesling", "Semillon"]
+
+[[appellation]]
+name = "Castilla"
+kind = "IGP"
+synonyms = ["Vino de la Tierra de Castilla", "Tierra de Castilla"]
+# Castilla: pliego de condiciones (MAPA file castilla_2021_11_09), section 6: 29 white and 28 red; Alarije = Malvasia Riojana, Palomino = Palomino Fino, Pardina o Jaen Blanco is one variety, Forcallat tinta = Forcallà, Frasco = Tinto Velasco, Crujidera = Moravia Dulce. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castilla_2021_11_09.pdf
+grape_names = { "Jaén Blanco" = "Pardina" }
+varieties = ["Airén", "Malvasía Riojana", "Albarín Blanco", "Albariño", "Albillo Dorado", "Albillo Real", "Colombard", "Chardonnay", "Garnacha Blanca", "Gewürztraminer", "Macabeo", "Malvar", "Malvasía Aromática", "Pardillo", "Merseguera", "Montúa", "Moscatel de Grano Menudo", "Moscatel de Alejandría", "Palomino Fino", "Pardina", "Parellada", "Pedro Ximénez", "Planta Nova", "Riesling", "Sauvignon Blanc", "Torrontés", "Verdejo", "Verdoncho", "Viognier", "Bobal", "Cabernet Sauvignon", "Cabernet Franc", "Coloraillo", "Forcallà", "Garnacha Peluda", "Garnacha Tinta", "Garnacha Tintorera", "Graciano", "Malbec", "Marselan", "Mazuelo", "Mencía", "Merlot", "Monastrell", "Moravia Agria", "Moravia Dulce", "Moribel", "Petit Verdot", "Pinot Noir", "Prieto Picudo", "Rojal", "Syrah", "Tempranillo", "Tinto de la Pámpana Blanca", "Tinto Fragoso", "Tinto Velasco", "Touriga Nacional"]
+
+[[appellation]]
+name = "Castilla y León"
+kind = "IGP"
+# Castilla y Leon: pliego de condiciones (MAPA file castillayleon_2020_11_23), section 6: 25 white and 24 red (main + secondary); Rojal = Malvasia Riojana, Mandón = Garró, Bruñal = Albarín Tinto, Rabigato = Puesta en Cruz, Merenzao = Bastardillo Chico / Negro Sauri, Garnacha Roja = Garnacha Gris. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castillayleon_2020_11_23.pdf
+grape_names = { "Rojal" = "Malvasía Riojana" }
+varieties = ["Albillo Mayor", "Albillo Real", "Macabeo", "Verdejo", "Malvasía Riojana", "Albarín Blanco", "Albariño", "Chardonnay", "Garnacha Blanca", "Dona Branca", "Gewürztraminer", "Godello", "Hondarrabi Zuri", "Maturana Blanca", "Montúa", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Palomino Fino", "Rabigato", "Riesling", "Rufete Serrano Blanco", "Sauvignon Blanc", "Tempranillo Blanco", "Treixadura", "Viognier", "Garnacha Tinta", "Juan García", "Mencía", "Prieto Picudo", "Tempranillo", "Albarín Tinto", "Cabernet Sauvignon", "Estaladiña", "Gajo Arroba", "Garnacha Gris", "Garnacha Tintorera", "Graciano", "Hondarrabi Beltza", "Malbec", "Garró", "Maturana Tinta", "Merenzao", "Merlot", "Petit Verdot", "Pinot Noir", "Rufete", "Syrah", "Tinta Jeromo", "Touriga Nacional"]
+
+[[appellation]]
+name = "Costa de Cantabria"
+kind = "IGP"
+# Costa de Cantabria: MAPA file costa_de_cantabria_2014_06_30 is the documento unico (PGI-ES-A0129-AM01), section 6: main grapes Albarino, Ondarrabi Zuri, Riesling, Godello, Gewurztraminer, Chardonnay; secondary Ondarrabi Beltza and Treixadura. Albarino and Hondarrabi Zuri are kept as two varieties because the file lists them on separate lines. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/costa_de_cantabria_2014_06_30.pdf
+varieties = ["Albariño", "Hondarrabi Zuri", "Riesling", "Godello", "Gewürztraminer", "Chardonnay", "Hondarrabi Beltza", "Treixadura"]
+
+[[appellation]]
+name = "Cumbres del Guadalfeo"
+kind = "IGP"
+# Cumbres del Guadalfeo: pliego de condiciones (MAPA file cumbres_del_guadalfeo_2014_06_07), section F: 11 white and 8 red; Jaen Blanca and Baladi Verdejo are the same variety (Baladí). Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cumbres_del_guadalfeo_2014_06_07.pdf
+varieties = ["Montúa", "Chardonnay", "Sauvignon Blanc", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Pedro Ximénez", "Vijiriega", "Perruno", "Viognier", "Baladí", "Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Pinot Noir", "Syrah", "Petit Verdot"]
+
+[[appellation]]
+name = "Cádiz"
+kind = "IGP"
+# Cadiz: pliego de condiciones (MAPA file cadiz_2014_12_17), section F: 11 white and 11 red; Palomino = Palomino Fino, Montua (Chelva) = Montúa. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cadiz_2014_12_17.pdf
+# Tintilla de Rota is its own variety (RD 1338/2018, annex XXI, Andalucía).
+varieties = ["Garrido Fino", "Palomino Fino", "Chardonnay", "Moscatel de Alejandría", "Montúa", "Perruno", "Macabeo", "Sauvignon Blanc", "Pedro Ximénez", "Riesling", "Verdejo", "Tempranillo", "Syrah", "Cabernet Sauvignon", "Garnacha Tinta", "Monastrell", "Merlot", "Graciano", "Petit Verdot", "Cabernet Franc", "Mollar Cano", "Tintilla de Rota"]
+
+[[appellation]]
+name = "Córdoba"
+kind = "IGP"
+# Cordoba: pliego de condiciones (MAPA file cordoba_2014_06_27), section F: 6 red varieties only. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cordoba_2014_06_27.pdf
+# Tintilla de Rota is its own variety (RD 1338/2018, annex XXI, Andalucía).
+varieties = ["Cabernet Sauvignon", "Merlot", "Syrah", "Tempranillo", "Pinot Noir", "Tintilla de Rota"]
+
+[[appellation]]
+name = "Desierto de Almería"
+kind = "IGP"
+# Desierto de Almeria: pliego de condiciones (MAPA file desierto_almeria_2014_27_06), section F: 4 white and 6 red; its generic Moscatel is kept generic. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/desierto_almeria_2014_27_06.pdf
+varieties = ["Chardonnay", "Moscatel", "Macabeo", "Sauvignon Blanc", "Tempranillo", "Cabernet Sauvignon", "Monastrell", "Merlot", "Syrah", "Garnacha Tinta"]
+
+[[appellation]]
+name = "Extremadura"
+kind = "IGP"
+# Extremadura: pliego de condiciones (MAPA file extremadura_2023_02_02), section 6: 21 white and 15 red; Alarije o Subirat Parent = Malvasia Riojana, Jaen Blanco = Pardina, Dona Blanca o Ciguente = Dona Branca. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/extremadura_2023_02_02.pdf
+# Cayetana Blanca and Pardina are two varieties (RD 1338/2018, annex XXI, Extremadura).
+grape_names = { "Jaén Blanco" = "Pardina" }
+varieties = ["Malvasía Riojana", "Borba", "Pardina", "Macabeo", "Chardonnay", "Montúa", "Beba", "Malvar", "Parellada", "Pedro Ximénez", "Verdejo", "Dona Branca", "Sauvignon Blanc", "Gewürztraminer", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Perruno", "Riesling", "Torrontés", "Viognier", "Xarel·lo", "Bobal", "Cabernet Sauvignon", "Garnacha Tinta", "Graciano", "Mazuelo", "Merlot", "Monastrell", "Tempranillo", "Syrah", "Pinot Noir", "Jaén Tinto", "Morisca", "Petit Verdot", "Tinto de la Pámpana Blanca", "Garnacha Tintorera", "Cayetana Blanca"]
+
+[[appellation]]
+name = "Formentera"
+kind = "IGP"
+# Formentera: pliego de condiciones (MAPA file formentera_2024_05_08), section 6: 6 red and 6 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/formentera_2024_05_08.pdf
+varieties = ["Monastrell", "Fogoneu", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Malvasía Aromática", "Prensal Blanc", "Chardonnay", "Viognier", "Garnacha Blanca", "Moscatel de Grano Menudo"]
+
+[[appellation]]
+name = "Ibiza"
+kind = "IGP"
+synonyms = ["Eivissa"]
+# Ibiza: pliego de condiciones (MAPA file ibiza_2014_06_25), section 6: 5 red and 6 white; its Malvasia is the generic one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ibiza_2014_06_25.pdf
+varieties = ["Monastrell", "Tempranillo", "Merlot", "Cabernet Sauvignon", "Syrah", "Macabeo", "Chardonnay", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Malvasía"]
+
+[[appellation]]
+name = "Illes Balears"
+kind = "IGP"
+synonyms = ["Islas Baleares"]
+# Illes Balears: pliego de condiciones (MAPA file illes_balears_2014_06_25), section 6: 9 red and 10 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/illes_balears_2014_06_25.pdf
+varieties = ["Manto Negro", "Cabernet Sauvignon", "Callet", "Fogoneu", "Merlot", "Monastrell", "Syrah", "Tempranillo", "Pinot Noir", "Prensal Blanc", "Chardonnay", "Macabeo", "Malvasía Aromática", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Riesling", "Sauvignon Blanc", "Viognier"]
+
+[[appellation]]
+name = "Isla de Menorca"
+kind = "IGP"
+synonyms = ["Illa de Menorca", "Menorca"]
+# Isla de Menorca: pliego de condiciones (MAPA file illa_de_menorca_2025_03_10), section 6 (mention Illa de Menorca): 6 red and 7 white; its Malvasia is the generic one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/illa_de_menorca_2025_03_10.pdf
+varieties = ["Cabernet Sauvignon", "Merlot", "Monastrell", "Syrah", "Tempranillo", "Garnacha Tinta", "Chardonnay", "Macabeo", "Malvasía", "Moscatel de Alejandría", "Parellada", "Prensal Blanc", "Garnacha Blanca"]
+
+[[appellation]]
+name = "Laderas del Genil"
+kind = "IGP"
+# Laderas del Genil: pliego de condiciones (MAPA file laderas_del_genil_2014_05_14), section F: 14 white and 10 red; Baladi Verdejo = Baladí, Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laderas_del_genil_2014_05_14.pdf
+varieties = ["Vijiriega", "Macabeo", "Pedro Ximénez", "Palomino Fino", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Chardonnay", "Sauvignon Blanc", "Viognier", "Baladí", "Gewürztraminer", "Riesling", "Torrontés", "Albariño", "Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Pinot Noir", "Petit Verdot", "Monastrell", "Cabernet Franc", "Romé"]
+
+[[appellation]]
+name = "Laujar-Alpujarra"
+kind = "IGP"
+# Laujar-Alpujarra: pliego de condiciones (MAPA file laujar_alpujarra_2014_27_06), section F: 7 white and 8 red; Jaen Blanco = Baladí. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laujar_alpujarra_2014_27_06.pdf
+varieties = ["Baladí", "Macabeo", "Chardonnay", "Vijiriega", "Pedro Ximénez", "Moscatel de Grano Menudo", "Viognier", "Cabernet Sauvignon", "Merlot", "Monastrell", "Tempranillo", "Garnacha Tinta", "Pinot Noir", "Petit Verdot", "Syrah"]
+
+[[appellation]]
+name = "Liébana"
+kind = "IGP"
+# Liebana: pliego de condiciones (MAPA file liebana_2014_06_30), section 6: 6 red and 4 white; Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/liebana_2014_06_30.pdf
+varieties = ["Mencía", "Tempranillo", "Garnacha Tinta", "Graciano", "Syrah", "Cabernet Sauvignon", "Palomino Fino", "Chardonnay", "Godello", "Gewürztraminer"]
+
+[[appellation]]
+name = "Los Palacios"
+kind = "IGP"
+# Los Palacios: pliego de condiciones (MAPA file los_palacios_2014_27_06), section F: 4 white varieties only. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/los_palacios_2014_27_06.pdf
+varieties = ["Airén", "Chardonnay", "Colombard", "Sauvignon Blanc"]
+
+[[appellation]]
+name = "Mallorca"
+kind = "IGP"
+# Mallorca: pliego de condiciones (MAPA file mallorca_2026_01_15), section 6: 13 red and 11 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/mallorca_2026_01_15.pdf
+varieties = ["Callet", "Manto Negro", "Cabernet Sauvignon", "Fogoneu", "Merlot", "Monastrell", "Syrah", "Tempranillo", "Pinot Noir", "Gorgollasa", "Escursac", "Giró Negre", "Esperó de Gall", "Prensal Blanc", "Chardonnay", "Macabeo", "Malvasía Aromática", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Riesling", "Sauvignon Blanc", "Giró Ros", "Viognier"]
+
+[[appellation]]
+name = "Murcia"
+kind = "IGP"
+# Murcia: pliego de condiciones (MAPA file murcia_2014_10_06), section 6: 12 white and 11 red.
+# Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/murcia_2014_10_06.pdf
+varieties = ["Airén", "Merseguera", "Moscatel de Alejandría", "Pedro Ximénez", "Verdil", "Macabeo", "Chardonnay", "Malvasía", "Moscatel de Grano Menudo", "Sauvignon Blanc", "Forcallat Blanca", "Viognier", "Garnacha Tinta", "Monastrell", "Tempranillo", "Bonicaire", "Cabernet Sauvignon", "Forcallà", "Garnacha Tintorera", "Merlot", "Moravia Dulce", "Petit Verdot", "Syrah"]
+
+[[appellation]]
+name = "Norte de Almería"
+kind = "IGP"
+# Norte de Almeria: pliego de condiciones (MAPA file norte_de_almeria_2014_27_06), section F: 4 white and 5 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/norte_de_almeria_2014_27_06.pdf
+varieties = ["Airén", "Chardonnay", "Macabeo", "Sauvignon Blanc", "Cabernet Sauvignon", "Merlot", "Monastrell", "Tempranillo", "Syrah"]
+
+[[appellation]]
+name = "Ribeiras do Morrazo"
+kind = "IGP"
+# Ribeiras do Morrazo: pliego de condiciones (MAPA file ribeiras_do_morrazo_2025_09_16), section 6: 7 white and 7 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribeiras_do_morrazo_2025_09_16.pdf
+varieties = ["Albariño", "Caíño Blanco", "Godello", "Loureira", "Treixadura", "Albarín Blanco", "Torrontés", "Brancellao", "Caíño Tinto", "Pedral", "Espadeiro", "Loureiro Tinto", "Mencía", "Sousón"]
+
+[[appellation]]
+name = "Ribera del Andarax"
+kind = "IGP"
+# Ribera del Andarax: pliego de condiciones (MAPA file ribera_del_andarax_2014_04_04), section F: 3 white and 7 red; Garnacha = Garnacha Tinta. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_del_andarax_2014_04_04.pdf
+varieties = ["Chardonnay", "Macabeo", "Sauvignon Blanc", "Cabernet Sauvignon", "Merlot", "Monastrell", "Tempranillo", "Garnacha Tinta", "Pinot Noir", "Syrah"]
+
+[[appellation]]
+name = "Ribera del Gállego-Cinco Villas"
+kind = "IGP"
+# Ribera del Gallego-Cinco Villas: pliego de condiciones (MAPA file ribera_gallego_cinco_villas_2014_06_30), section F: 7 red and 2 white; Moristel (Juan Ibanez) is one variety. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_gallego_cinco_villas_2014_06_30.pdf
+varieties = ["Cabernet Sauvignon", "Garnacha Tinta", "Mazuelo", "Merlot", "Moristel", "Syrah", "Tempranillo", "Garnacha Blanca", "Macabeo"]
+
+[[appellation]]
+name = "Ribera del Jiloca"
+kind = "IGP"
+# Ribera del Jiloca: pliego de condiciones (MAPA file ribera_jiloca_2014_06_30), section F: 10 red and 3 white. Its extra red 'robal', listed apart from Bobal, is not in our catalog and is left out. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_jiloca_2014_06_30.pdf
+varieties = ["Garnacha Tinta", "Cabernet Sauvignon", "Bobal", "Merlot", "Mazuelo", "Monastrell", "Moristel", "Syrah", "Tempranillo", "Macabeo", "Garnacha Blanca", "Chardonnay"]
+
+[[appellation]]
+name = "Ribera del Queiles"
+kind = "IGP"
+# Ribera del Queiles: pliego de condiciones (E-Bacchus PGI-ES-A0083, received 2011-10-04, MAPA file
+# "nov14"), section 6: only 6 red varieties (the pliego allows dry red wines only). Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/htm/pliego-ribera-del-queiles-nov14.pdf
+varieties = ["Cabernet Sauvignon", "Graciano", "Garnacha Tinta", "Merlot", "Tempranillo", "Syrah"]
+
+[[appellation]]
+name = "Serra de Tramuntana-Costa Nord"
+kind = "IGP"
+# Serra de Tramuntana-Costa Nord: pliego de condiciones (MAPA file serra_de_tramuntana_costa_nord_2014_06_25), section 6: 7 red and 8 white; its Malvasia is the generic one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/serra_de_tramuntana_costa_nord_2014_06_25.pdf
+varieties = ["Cabernet Sauvignon", "Callet", "Manto Negro", "Merlot", "Monastrell", "Syrah", "Tempranillo", "Chardonnay", "Macabeo", "Malvasía", "Moscatel de Alejandría", "Moscatel de Grano Menudo", "Parellada", "Prensal Blanc", "Sauvignon Blanc"]
+
+[[appellation]]
+name = "Sierra Norte de Sevilla"
+kind = "IGP"
+# Sierra Norte de Sevilla: pliego de condiciones (MAPA file sierra_norte_de_sevilla_2014_27_06), section F: 7 white and 9 red; Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf
+# Tintilla de Rota is its own variety (RD 1338/2018, annex XXI, Andalucía).
+varieties = ["Chardonnay", "Colombard", "Sauvignon Blanc", "Moscatel de Alejandría", "Palomino Fino", "Pedro Ximénez", "Viognier", "Tempranillo", "Garnacha Tinta", "Cabernet Sauvignon", "Cabernet Franc", "Merlot", "Pinot Noir", "Petit Verdot", "Syrah", "Tintilla de Rota"]
+
+[[appellation]]
+name = "Sierra Sur de Jaén"
+kind = "IGP"
+# Sierra Sur de Jaen: pliego de condiciones (MAPA file sierra_sur_de_jaen_2014_27_06), section F: 6 red and 2 white; its Jaen Blanco is declared a synonym of Baladi Verdejo = Baladí. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_sur_de_jaen_2014_27_06.pdf
+varieties = ["Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Pinot Noir", "Baladí", "Chardonnay"]
+
+[[appellation]]
+name = "Sierras de Las Estancias y Los Filabres"
+kind = "IGP"
+# Sierras de Las Estancias y Los Filabres: pliego de condiciones (MAPA file sierras_estancias_filabres_2014_27_06), section F: 5 white and 8 red. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierras_estancias_filabres_2014_27_06.pdf
+varieties = ["Macabeo", "Chardonnay", "Moscatel de Grano Menudo", "Airén", "Sauvignon Blanc", "Tempranillo", "Cabernet Sauvignon", "Monastrell", "Merlot", "Syrah", "Garnacha Tinta", "Pinot Noir", "Petit Verdot"]
+
+[[appellation]]
+name = "Torreperogil"
+kind = "IGP"
+# Torreperogil: pliego de condiciones (MAPA file torreperogil_2014_27_06), section F: 4 red and 2 white; its Jaen Blanco is declared a synonym of Baladi Verdejo = Baladí. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/torreperogil_2014_27_06.pdf
+varieties = ["Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Syrah", "Baladí", "Pedro Ximénez"]
+
+[[appellation]]
+name = "Val do Miño-Ourense"
+kind = "IGP"
+synonyms = ["Valle del Miño-Ourense"]
+# Val do Mino-Ourense: pliego de condiciones (MAPA file valle_del_mino_ourense_2014_06_26), section 6: 6 white and 8 red; Mouraton = Juan Garcia. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_mino_ourense_2014_06_26.pdf
+varieties = ["Treixadura", "Torrontés", "Godello", "Albariño", "Loureira", "Palomino Fino", "Mencía", "Brancellao", "Juan García", "Sousón", "Caíño Bravo", "Caíño Longo", "Caíño Tinto", "Garnacha Tintorera"]
+
+[[appellation]]
+name = "Terras do Navia"
+kind = "IGP"
+# Terras do Navia: pliego de condiciones (MAPA file terras-do-navia_2023_02_15), section 6: 7 white and 6 red; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/terras-do-navia_2023_02_15.pdf
+varieties = ["Albarín Blanco", "Albariño", "Caíño Blanco", "Godello", "Loureira", "Treixadura", "Torrontés", "Albarín Tinto", "Mencía", "Merenzao", "Brancellao", "Caíño Tinto", "Loureiro Tinto"]
+
+[[appellation]]
+name = "Urbezo"
+kind = "DO"
+# Urbezo: pliego de condiciones (MAPA file urbezo_2024_10_25_pc), section 6: 6 red and 3 white (pliego of 2019-03-04, modified 2021-06-30); Mazuela = Mazuelo; added to the catalog, it was missing. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/urbezo_2024_10_25_pc.pdf
+varieties = ["Garnacha Tinta", "Cabernet Sauvignon", "Mazuelo", "Merlot", "Syrah", "Tempranillo", "Chardonnay", "Garnacha Blanca", "Moscatel de Alejandría"]
+
+[[appellation]]
+name = "Valdejalón"
+kind = "IGP"
+# Valdejalon: pliego de condiciones (MAPA file valdejalon_2014_06_30), section F: 8 red and 4 white. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valdejalon_2014_06_30.pdf
+varieties = ["Cabernet Sauvignon", "Garnacha Tinta", "Graciano", "Mazuelo", "Merlot", "Monastrell", "Syrah", "Tempranillo", "Chardonnay", "Garnacha Blanca", "Macabeo", "Moscatel de Alejandría"]
+
+[[appellation]]
+name = "Valle del Cinca"
+kind = "IGP"
+# Valle del Cinca: pliego de condiciones (MAPA file valle_del_cinca_2017_04_04), section 6: 19 varieties; Chenin = Chenin Blanc, its Malvasia is the generic one. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_cinca_2017_04_04.pdf
+varieties = ["Macabeo", "Chardonnay", "Sauvignon Blanc", "Chenin Blanc", "Malvasía", "Riesling", "Gewürztraminer", "Moscatel de Alejandría", "Garnacha Tinta", "Tempranillo", "Cabernet Sauvignon", "Merlot", "Syrah", "Cabernet Franc", "Graciano", "Mazuelo", "Moristel", "Parraleta", "Pinot Noir"]
+
+[[appellation]]
+name = "Valles de Sadacia"
+kind = "IGP"
+# Valles de Sadacia: pliego de condiciones (MAPA file valles_de_sadacia_2014_06_27), section 6: sweet or
+# dry white, at least 85% of the two Moscatels. The other 15% may be any white authorized in La Rioja,
+# which the pliego does not name, so only the two Moscatels are listed. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valles_de_sadacia_2014_06_27.pdf
+varieties = ["Moscatel de Grano Menudo", "Moscatel de Alejandría"]
+
+[[appellation]]
+name = "Villaviciosa de Córdoba"
+kind = "IGP"
+# Villaviciosa de Cordoba: pliego de condiciones (MAPA file villaviciosa_de_cordoba_2014_27_06), section F: 10 white varieties only; Baladi Verdejo = Baladí, Jaen Blanco = Baladí, Palomino = Palomino Fino. Consulted 2026-12-09.
+#   https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/villaviciosa_de_cordoba_2014_27_06.pdf
+varieties = ["Baladí", "Calagraño", "Moscatel de Alejandría", "Palomino Fino", "Pedro Ximénez", "Airén", "Torrontés", "Verdejo"]

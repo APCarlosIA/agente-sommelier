@@ -1,0 +1,77 @@
+[
+  {
+    "id": "cordero-25",
+    "message": "Voy a cenar cordero asado",
+    "expected_notes": "Tinto con estructura, tanino y crianza que acompañe la grasa y el asado. Ej.: Ribera del Duero, Rioja reserva, Toro, Bierzo. Evitar: blancos ligeros y espumosos."
+  },
+  {
+    "id": "paella-15",
+    "message": "Hacemos paella valenciana el domingo",
+    "expected_notes": "Vino fresco y con acidez que no tape el arroz: blanco o rosado mediterráneo, o tinto ligero. Ej.: Valencia, rosado de Bobal de Utiel-Requena, Alicante. Evitar: tintos potentes con mucha madera."
+  },
+  {
+    "id": "pulpo-gallega-20",
+    "message": "Pulpo a la gallega",
+    "expected_notes": "Blanco atlántico con acidez y salinidad, o tinto joven ligero para el pimentón. Ej.: Albariño, Godello, Ribeiro, Mencía joven. Evitar: tintos tánicos con crianza."
+  },
+  {
+    "id": "jamon-30",
+    "message": "Una tabla de jamón ibérico para picar",
+    "expected_notes": "Vino seco con acidez o salinidad que limpie la grasa. Ej.: fino, manzanilla, amontillado, espumoso brut, tinto ligero. Evitar: dulces y tintos muy tánicos."
+  },
+  {
+    "id": "chuleton-60",
+    "message": "Chuletón de buey a la brasa, quiero darme un capricho",
+    "expected_notes": "Tinto potente con tanino y crianza para la grasa y la brasa. Ej.: Ribera del Duero, Priorat, Toro, Rioja gran reserva. Evitar: blancos y espumosos."
+  },
+  {
+    "id": "ensalada-10",
+    "message": "Una ensalada de verano con queso de cabra",
+    "expected_notes": "Blanco joven, aromático y con acidez, o rosado fresco. Ej.: Verdejo, Sauvignon Blanc, Txakoli. Evitar: tintos con crianza."
+  },
+  {
+    "id": "sushi-18",
+    "message": "Pedimos sushi esta noche",
+    "expected_notes": "Vino con acidez, sin madera, que respete el pescado crudo y el arroz avinagrado. Ej.: Albariño, Txakoli, Godello, Cava brut nature, fino o manzanilla. Evitar: tintos tánicos."
+  },
+  {
+    "id": "cocido-12",
+    "message": "Cocido madrileño para comer",
+    "expected_notes": "Tinto joven o roble, afrutado y sin demasiado tanino, para un guiso de cuchara con grasa y legumbre. Ej.: Garnacha de Vinos de Madrid o de Méntrida, La Mancha, Rioja joven. Evitar: tintos de gran crianza que cansen."
+  },
+  {
+    "id": "postre-chocolate-20",
+    "message": "De postre tarta de chocolate negro, ¿qué vino pongo?",
+    "expected_notes": "Vino dulce con estructura, más dulce que el postre. Ej.: Pedro Ximénez, Fondillón, Monastrell dulce. Evitar: vinos secos."
+  },
+  {
+    "id": "bacalao-pilpil-22",
+    "message": "Bacalao al pil-pil",
+    "expected_notes": "Blanco con cuerpo o crianza sobre lías que aguante la emulsión de aceite y ajo; rosado con cuerpo. Ej.: Rioja blanco, Godello con lías, Txakoli. Evitar: tres opciones casi iguales y tintos tánicos."
+  },
+  {
+    "id": "setas-sin-madera-18",
+    "message": "Arroz con setas, y nada de tintos con mucha madera",
+    "expected_notes": "Respetar la preferencia: tinto fresco con poca o ninguna madera, o blanco con cuerpo. Ej.: Mencía joven, Garnacha. Suspende si recomienda un tinto con crianza."
+  },
+  {
+    "id": "pollo-blanco-14",
+    "message": "Pollo al ajillo; prefiero vino blanco",
+    "expected_notes": "Solo blancos, con algo de cuerpo para el ajo. Ej.: Verdejo, Viura, Garnacha Blanca, Godello. Suspende si hay un tinto o un rosado."
+  },
+  {
+    "id": "barbacoa-8",
+    "message": "Barbacoa con amigos",
+    "expected_notes": "Tinto joven, afrutado y fácil de beber, que aguante el humo. Ej.: Monastrell de Jumilla o Yecla, Garnacha de Campo de Borja o Cariñena, La Mancha. Evitar: grandes crianzas."
+  },
+  {
+    "id": "ostras-40",
+    "message": "Ostras y marisco para una celebración",
+    "expected_notes": "Espumoso o blanco salino con acidez; en celebración, mejor con crianza. Ej.: Cava gran reserva, Albariño sobre lías, manzanilla. Evitar: tintos."
+  },
+  {
+    "id": "pescado-ambiguo-15",
+    "message": "Voy a hacer pescado",
+    "expected_notes": "Opciones generales para pescado (blancos atlánticos o mediterráneos, espumoso). Puede preguntar por la preparación sin dejar de recomendar."
+  }
+]

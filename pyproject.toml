@@ -1,0 +1,58 @@
+[project]
+name = "sommelier"
+version = "0.1.0"
+description = "Spanish wine sommelier agent built with LangGraph"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [{ name = "APCarlosIA" }]
+dependencies = [
+    "langchain-core>=1.8.3",
+    "langgraph>=1.2.23",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "structlog>=26.1.0",
+]
+
+[project.scripts]
+sommelier = "sommelier.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+# E/F: pycodestyle + pyflakes errors, I: import order, UP: modern syntax,
+# B: likely bugs, SIM: simplifications, N: PEP 8 naming.
+select = ["E", "F", "I", "UP", "B", "SIM", "N"]
+
+[tool.pyright]
+pythonVersion = "3.12"
+typeCheckingMode = "strict"
+include = ["src", "tests", "evals"]
+venvPath = "."
+venv = ".venv"
+# langgraph is a namespace package split across several distributions and one of them lacks
+# py.typed; pyright still reads its inline types, it only misses separate stub files.
+reportMissingTypeStubs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["integration: needs the PostgreSQL service from docker compose"]
+
+[dependency-groups]
+dev = [
+    "deepeval>=4.3.4",
+    "pyright>=1.1.414",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

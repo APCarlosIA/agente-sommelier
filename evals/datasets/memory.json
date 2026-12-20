@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cordero-en-blanco",
+    "turns": ["Voy a cenar cordero asado", "¿y en blanco?"],
+    "dish_contains": "cordero",
+    "preference_contains": ["blanc"]
+  },
+  {
+    "id": "paella-con-burbuja",
+    "turns": ["Paella valenciana", "¿y algo con burbuja?"],
+    "dish_contains": "paella",
+    "preference_contains": ["burbuj", "espum"]
+  },
+  {
+    "id": "pulpo-en-tinto",
+    "turns": ["Pulpo a la gallega", "Prefiero un tinto"],
+    "dish_contains": "pulpo",
+    "preference_contains": ["tint"]
+  },
+  {
+    "id": "chuleton-tres-turnos",
+    "turns": [
+      "Vamos a hacer chuletón a la brasa",
+      "Me gustan los tintos con cuerpo",
+      "¿Y si no quiero mucha madera?"
+    ],
+    "dish_contains": "chulet",
+    "preference_contains": ["madera"]
+  }
+]
